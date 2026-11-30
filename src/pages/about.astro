@@ -1,6 +1,16 @@
 ---
 import Base from '../layouts/Base.astro';
 import {bio,resume} from '../data/portfolio';
-const services=[['品牌廣告與形象影片','美迪婦產科','medi-clinic'],['衛教與醫師短影音','問8 醫師來解惑','wen8'],['活動紀錄與後製','Under Armour 體育競賽','under-armour'],['導演與編劇','我的搖滾青春','first-crush'],['現場收音與混音','山中怪人','mountain-stranger']];
+const roles=[
+ ['2024.07 至今','牛蛙股份有限公司','影音企劃','問8 企劃、拍攝與剪輯；美迪形象廣告腳本、拍攝與剪輯；四位醫師短影音的現場導演與後製。'],
+ ['2024.07–2025.02','錨點影音股份有限公司','特約影音企劃',''],
+ ['2024.01–2024.07','金麟生命有限公司','影音企劃編導','金麟人間計畫的企劃、拍攝與剪輯。'],
+ ['2020.08–2024.01','樂宇宙科技股份有限公司','行銷助理','']
+];
+const services=[['品牌廣告與形象影片','美迪婦產科','medi-clinic'],['衛教與人物短影音','問8 醫師來解惑','wen8'],['直式產品廣告','統一藥品 順暢 Plus','uni-journal'],['活動紀錄與後製','Under Armour 體育競賽','under-armour'],['導演與編劇','我的搖滾青春','first-crush'],['現場收音與混音','山中怪人','mountain-stranger']];
 ---
-<Base title="關於我與接案｜劉宇軒"><section class="wrap section aboutpage"><div class="aboutlead"><div><h1 class="page-title">劉宇軒</h1><i class="aboutenglish">Yu-Hsuan Liu</i></div><p>{bio}</p></div><h2>接案範圍</h2><div class="service-list">{services.map(([s,t,id])=><a href={'/works/'+id+'/'}><b>{s}</b><span>{t}</span></a>)}</div><section class="notes"><h2>工作經歷</h2><p><b>牛蛙股份有限公司｜影音企劃</b><br/>製作四位醫師的社群短片、問8 衛教影片與美迪形象廣告，也開發 LINE 對話及藥局報表功能。</p><p>另曾任錨點影音特約影音企劃、金麟生命影音企劃編導。</p></section><section class="notes" id="contact"><h2>合作與聯絡</h2><div class="contact-links"><a href="mailto:eric00259@gmail.com">eric00259@gmail.com</a><a href="tel:+886975000360">0975-000-360</a></div><a class="button ink" href={resume} target="_blank" rel="noopener noreferrer">查看 104 履歷</a></section></section></Base>
+<Base title="個人簡歷與接案｜劉宇軒"><section class="wrap section aboutpage"><div class="aboutlead"><div><h1 class="page-title">劉宇軒</h1><i class="aboutenglish">Yu-Hsuan Liu</i></div><div><p>{bio}</p><div class="actions"><a class="button ink" href={resume} target="_blank" rel="noopener noreferrer">完整 104 履歷</a><a class="textlink" href="#contact">洽談合作</a></div></div></div>
+<section class="resume-block"><h2>現職與相關經歷</h2><dl class="experience">{roles.map(([time,company,role,description])=><div><dt>{time}</dt><dd><b>{company}｜{role}</b>{description&&<p>{description}</p>}</dd></div>)}</dl></section>
+<section class="resume-block"><h2>學歷與專長</h2><p>國立臺灣藝術大學 電影學系畢業（2017–2023）</p><p>導演、編劇、現場拍攝、剪輯、現場收音與後期聲音設計。</p></section>
+<section class="resume-block"><h2>接案範圍與代表作</h2><div class="service-list">{services.map(([s,t,id])=><a href={'/works/'+id+'/'}><b>{s}</b><span>{t}</span></a>)}</div></section>
+<section class="notes" id="contact"><h2>接案與工作邀約</h2><div class="contact-links"><a href="mailto:eric00259@gmail.com">eric00259@gmail.com</a><a href="tel:+886975000360">0975-000-360</a></div></section></section></Base>

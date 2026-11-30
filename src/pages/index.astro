@@ -1,14 +1,16 @@
 ---
 import Base from '../layouts/Base.astro';
 import Card from '../components/Card.astro';
-import {project,asset,detail,youtubeId,bio} from '../data/portfolio';
+import {project,asset,detail,youtubeId,bio,horizontalPicks,portraitPicks,projects} from '../data/portfolio';
 const hero=project('first-crush');
 const trailer=hero.media[0];
-const featured=[project('medi-clinic'),project('wen8'),project('dr-tu'),project('eatgether-five-stars')];
+
 ---
 <Base><section class="hero"><div class="wrap hero-inner"><div class="hero-copy"><div class="film-meta"><span></span>2023　／　校園歌舞短片</div><i class="english-title" lang="en">First Crush</i><h1>我的搖滾青春</h1><p class="credit">導演、編劇　劉宇軒</p><div class="actions"><a class="button lavender" href={trailer.url} data-youtube={youtubeId(trailer.url)} data-label="我的搖滾青春｜正式預告"><span aria-hidden="true">▶</span> 播放預告</a><a class="button outline" href={hero.media[1].url} target="_blank" rel="noopener noreferrer">看正片</a></div></div>
 <div class="still"><img src={asset(hero.cover)} alt="《我的搖滾青春》劇照，熱音社樂團在舞台上演出" fetchpriority="high" width="2048" height="1365"/></div>
 <div class="hero-foot"><span>2025 印度普納國際電影節入選</span><a href={detail(hero)}>電影介紹與劇本</a></div></div></section>
-<section class="wrap section"><div class="heading"><h2>精選商業作品</h2><a class="textlink" href="/works/">作品總覽</a></div><div class="featuregrid">{featured.map(p=><Card p={p}/>)}</div></section>
-<section class="archive-band"><div class="wrap section"><div class="heading"><h2>全部作品</h2><a class="textlink" href="/works/">瀏覽完整片單</a></div><div class="collection">{['品牌廣告','醫療社群','活動紀錄與幕後','電影','劇本','系統'].map(c=><a href={'/works/?category='+encodeURIComponent(c)}>{c}</a>)}</div></div></section>
-<section class="wrap section about-blurb"><h2>關於我</h2><div><p>{bio}</p><a class="textlink" href="/about/">經歷與接案範圍</a></div></section></Base>
+<section class="wrap section"><div class="heading"><h2>商業代表作</h2><a class="textlink" href="/works/">全部 {projects.length} 個作品與案例</a></div>
+<h3 class="format-title">橫式｜衛教節目與品牌形象</h3><div class="show-wide">{horizontalPicks.map(p=><Card p={p}/>)}</div>
+<h3 class="format-title next-format">直式｜品牌廣告與醫師短影音</h3><div class="show-vertical">{portraitPicks.map(p=><Card p={p}/>)}</div></section>
+<section class="archive-band"><div class="wrap section"><div class="heading"><h2>全部作品</h2><a class="button ink" href="/works/">打開完整作品集</a></div><div class="collection">{['品牌廣告','醫療社群','活動紀錄與幕後','電影','劇本','系統'].map(c=><a href={'/works/?category='+encodeURIComponent(c)}>{c}</a>)}</div></div></section>
+<section class="wrap section about-blurb"><h2>劉宇軒｜簡歷</h2><div><p>{bio}</p><div class="actions"><a class="textlink" href="/about/">學經歷與技能</a><a class="textlink" href="/about/#contact">談合作</a></div></div></section></Base>

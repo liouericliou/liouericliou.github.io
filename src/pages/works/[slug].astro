@@ -1,14 +1,24 @@
 ---
 import Base from '../../layouts/Base.astro';
-import { projects,asset,youtubeId,type Project } from '../../data/portfolio';
+import { projects,asset,youtubeId,platform,type Media,type Project } from '../../data/portfolio';
 export function getStaticPaths(){return projects.map(p=>({params:{slug:p.slug},props:{p}}))}
 interface Props {p:Project}
 const {p}=Astro.props;
+function heading(m:Media) {
+  if(p.slug==='gold-kirin') return '官方社群專頁';
+  if(m.label.includes('劇本')||m.label.includes('大綱')) return '閱讀原稿';
+  return m.vertical?'直式短影音':'橫式影片';
+}
+const sections=[...new Set(p.media.map(heading))];
 ---
-<Base title={p.title+'｜劉宇軒'} description={p.summary} cover={p.cover||undefined}><section class="wrap section detail"><a class="textlink" href="/works/">返回作品總覽</a>
-<header class="project-head"><div class="cardmeta">{p.category}{p.year&&'　／　'+p.year}</div><h1 class="page-title">{p.title}</h1><p class="byline">{p.role}</p><p>{p.summary}</p></header>
-{p.cover&&p.media.length<=3&&<img class="project-still" src={asset(p.cover)} alt={p.title+'作品封面'}/>}
-{p.media.length>0&&<div class:list={['media-list',{tiles:p.media.some(m=>m.cover)&&p.media.length>3}]}>{p.media.map(m=><a class="media-item" href={m.url} target="_blank" rel="noopener noreferrer" data-youtube={youtubeId(m.url)} data-label={p.title+'｜'+m.label} data-vertical={m.vertical}>{m.cover&&p.media.length>3&&<img class:list={{vertical:m.vertical}} src={asset(m.cover)} alt="" loading="lazy"/>}<span>{m.label}</span></a>)}</div>}
-{p.more&&<p><a class="textlink" href={p.more} target="_blank" rel="noopener noreferrer">到官方頻道或粉絲專頁看更多</a></p>}
+<Base title={p.title+'｜劉宇軒'} description={p.summary} cover={p.cover||undefined}><section class="wrap section detail"><a class="textlink" href="/works/">返回完整作品集</a>
+<header class="project-head"><div class="cardmeta">{p.category}{p.year&&'　／　'+p.year}</div><h1 class="page-title">{p.title}</h1><p class="byline">{p.role}</p><p>{p.summary}</p>
+{p.more&&<a class="button ink" href={p.more} target="_blank" rel="noopener noreferrer">到 {platform(p.more)} 專頁看全部作品</a>}</header>
+{sections.map(group=><section class="case-group"><h2>{group}</h2><div class:list={['case-grid',{'portrait-grid':group==='直式短影音','link-list':group==='官方社群專頁'||group==='閱讀原稿'}]}>{p.media.filter(m=>heading(m)===group).map(m=>{
+const cover=m.cover||((m===p.media[0]&&group==='橫式影片')?p.cover:'');
+const id=youtubeId(m.url);
+const image=cover?asset(cover):id?'https://i.ytimg.com/vi/'+id+'/hqdefault.jpg':undefined;
+return <a class="case-item" href={m.url} target="_blank" rel="noopener noreferrer" data-youtube={youtubeId(m.url)} data-label={p.title+'｜'+m.label} data-vertical={m.vertical}>
+{image&&group!=='官方社群專頁'&&group!=='閱讀原稿'&&<img src={image} alt="" loading="lazy" onerror="this.hidden=true"/>}<span>{m.label}</span></a>})}</div></section>)}
 {p.note&&<section class="notes"><h2>導演筆記</h2><p>{p.note}</p></section>}{p.awards&&<section class="notes"><h2>影展紀錄</h2><ul>{p.awards.map(a=><li>{a}</li>)}</ul></section>}
 </section></Base>

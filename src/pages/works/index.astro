@@ -1,18 +1,30 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Card from '../../components/Card.astro';
-import {projects,categories} from '../../data/portfolio';
+import {projects,categories,groupTitles,projectGroup,horizontalPicks,portraitPicks,originals,type Project} from '../../data/portfolio';
+const ordered=[...new Set([...horizontalPicks,...portraitPicks,...projects])];
+function groupEntries(group: string): Project[] {
+  return ordered.flatMap(p=>{
+    if(projectGroup(p)===group) return [p];
+    if(group!=='直式短影音'||projectGroup(p)!=='橫式影片') return [];
+    const media=p.media.filter(m=>m.vertical);
+    if(!media.length) return [];
+    return [{...p,title:p.title+'（直式廣告版）',media,cover:media[0].cover||''}];
+  });
+}
 ---
-<Base title="作品總覽｜劉宇軒"><div class="wrap section"><h1 class="page-title">作品總覽</h1><nav class="filters" aria-label="作品分類">{categories.map((c,i)=><a class:list={{active:i===0}} href={i?'?category='+encodeURIComponent(c):'/works/'} data-filter={c}>{c}</a>)}</nav><p class="result" aria-live="polite">{projects.length} 件作品</p><div class="worksgrid">{projects.map(p=><Card p={p}/>)}</div></div>
+<Base title="作品總覽｜劉宇軒"><div class="wrap section"><h1 class="page-title">作品總覽</h1><nav class="filters" aria-label="作品分類">{categories.map((c,i)=><a class:list={{active:i===0}} href={i?'?category='+encodeURIComponent(c):'/works/'} data-filter={c}>{c}</a>)}</nav><p class="result" aria-live="polite">{projects.length} 件作品</p>{groupTitles.map(group=><section class="archive-group"><h2>{group}</h2><div class:list={['worksgrid',{'portrait-grid':group==='直式短影音'}]}>{groupEntries(group).map(p=><Card p={p}/>)}</div></section>)}
+<aside class="notes"><h2>Google 文件作品集</h2><div class="cardlinks">{originals.map(([name,id])=><a href={'https://docs.google.com/document/d/'+id+'/edit'} target="_blank" rel="noopener noreferrer">{name}</a>)}</div></aside></div>
 <script>
 const filters=[...document.querySelectorAll<HTMLAnchorElement>('[data-filter]')];
 function selectCategory(){
  const c=new URL(location.href).searchParams.get('category');
  const selected=filters.some(a=>a.dataset.filter===c)?c:'全部';
- let visible=0;
- for(const card of document.querySelectorAll<HTMLElement>('.card')){card.hidden=!(selected==='全部'||selected===card.dataset.category||(selected==='劇本'&&card.dataset.script==='true'));if(!card.hidden)visible++}
+ const visible=new Set<string>();
+ for(const card of document.querySelectorAll<HTMLElement>('.card')){card.hidden=!(selected==='全部'||selected===card.dataset.category||(selected==='劇本'&&card.dataset.script==='true'));if(!card.hidden)visible.add(card.dataset.slug!)}
+ for(const section of document.querySelectorAll<HTMLElement>('.archive-group')) section.hidden=!section.querySelector('.card:not([hidden])');
  for(const a of filters){a.classList.toggle('active',a.dataset.filter===selected);if(a.dataset.filter===selected)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')}
- document.querySelector<HTMLElement>('.result')!.textContent=visible+' 件作品';
+ document.querySelector<HTMLElement>('.result')!.textContent=visible.size+' 件作品';
 }
 filters.forEach(a=>a.addEventListener('click',e=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();history.pushState(null,'',a.href);selectCategory()}));window.addEventListener('popstate',selectCategory);selectCategory();
 </script></Base>
