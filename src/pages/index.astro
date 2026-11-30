@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import ProfilePhoto from '../components/ProfilePhoto.astro';
 import Card from '../components/Card.astro';
 import {project,asset,detail,youtubeId,bio,horizontalPicks,categories} from '../data/portfolio';
 const hero=project('first-crush');
@@ -16,4 +17,4 @@ const portraitPicks=['uni-journal','dr-tu','gold-kirin-zongyi','hua-yun'].map(pr
 <h3 class="format-title">橫式｜衛教、品牌形象與生命禮儀</h3><div class="show-wide">{horizontalPicks.map(p=><Card p={p}/>)}</div>
 <h3 class="format-title next-format">直式｜品牌與人物短影音</h3><div class="show-vertical">{portraitPicks.map(p=><Card p={p}/>)}</div></section>
 <section class="archive-band"><div class="wrap section"><div class="heading"><h2>全部作品</h2><a class="button ink" href="/works/">打開完整作品集</a></div><div class="collection">{categories.slice(1).map(c=><a href={'/works/?category='+encodeURIComponent(c)}>{c}</a>)}</div></div></section>
-<section class="wrap section about-blurb"><h2>劉宇軒｜簡歷</h2><div><p>{bio}</p><div class="actions"><a class="textlink" href="/about/">學經歷與技能</a><a class="textlink" href="/about/#contact">談合作</a></div></div></section></Base>
+<section class="wrap section about-blurb"><div class="profile-heading"><ProfilePhoto /><h2>劉宇軒｜簡歷</h2></div><div><p>{bio}</p><div class="actions"><a class="textlink" href="/about/">學經歷與技能</a><a class="textlink" href="/about/#contact">談合作</a></div></div></section></Base>

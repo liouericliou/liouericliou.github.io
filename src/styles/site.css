@@ -20,3 +20,13 @@
 .resume-layout .service-list a{flex-wrap:wrap}
 @media(max-width:900px){.resume-layout .experience>div{grid-template-columns:1fr;gap:6px}}
 @media(max-width:650px){.resume-layout{grid-template-columns:1fr}.worksgrid>.card,.case-grid>.case-item{min-width:0;overflow-wrap:anywhere}.worksgrid .cardlinks{display:grid;justify-items:start;gap:0}.worksgrid .cardlinks a{min-height:36px}}
+
+.profile-heading {
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+}
+
+.profile-heading .page-title {
+  margin-bottom: 0.25rem;
+}

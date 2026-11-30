@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import ProfilePhoto from '../components/ProfilePhoto.astro';
 import {bio,resume} from '../data/portfolio';
 const roles=[
  ['2024.07 至今','牛蛙股份有限公司','影音企劃','問8 企劃、拍攝與剪輯；美迪形象廣告腳本、拍攝與剪輯；四位醫師短影音的現場導演與後製。'],
@@ -9,7 +10,7 @@ const roles=[
 ];
 const services=[['品牌廣告與形象影片','美迪婦產科','medi-clinic'],['衛教與人物短影音','問8 醫師來解惑','wen8'],['直式產品廣告','統一藥品 順暢 Plus','uni-journal'],['活動紀錄與後製','Under Armour 體育競賽','under-armour'],['導演與編劇','我的搖滾青春','first-crush'],['現場收音與混音','山中怪人','mountain-stranger']];
 ---
-<Base title="個人簡歷與接案｜劉宇軒"><section class="wrap section aboutpage"><div class="aboutlead"><div><h1 class="page-title">劉宇軒</h1><i class="aboutenglish">Yu-Hsuan Liu</i></div><div><p>{bio}</p><div class="actions"><a class="button ink" href={resume} target="_blank" rel="noopener noreferrer">完整 104 履歷</a><a class="textlink" href="#contact">洽談合作</a></div></div></div>
+<Base title="個人簡歷與接案｜劉宇軒"><section class="wrap section aboutpage"><div class="aboutlead"><div class="profile-heading"><ProfilePhoto /><div><h1 class="page-title">劉宇軒</h1><i class="aboutenglish">Yu-Hsuan Liu</i></div></div><div><p>{bio}</p><div class="actions"><a class="button ink" href={resume} target="_blank" rel="noopener noreferrer">完整 104 履歷</a><a class="textlink" href="#contact">洽談合作</a></div></div></div>
 <div class="resume-layout"><div><section class="resume-block"><h2>現職與相關經歷</h2><dl class="experience">{roles.map(([time,company,role,description])=><div><dt>{time}</dt><dd><b>{company}｜{role}</b>{description&&<p>{description}</p>}</dd></div>)}</dl></section>
 <section class="resume-block"><h2>學歷與專長</h2><p>國立臺灣藝術大學 電影學系畢業（2017–2023）</p><p>導演、編劇、現場拍攝、剪輯、現場收音與後期聲音設計。</p></section>
 </div><div><section class="resume-block"><h2>接案範圍與代表作</h2><div class="service-list">{services.map(([s,t,id])=><a href={'/works/'+id+'/'}><b>{s}</b><span>{t}</span></a>)}</div></section>
