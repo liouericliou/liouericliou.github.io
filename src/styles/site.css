@@ -9,4 +9,9 @@
 @media(max-width:650px){.show-wide{grid-template-columns:1fr}.show-vertical,.worksgrid.portrait-grid,.case-grid,.case-grid.portrait-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px}.experience>div{grid-template-columns:1fr;gap:6px}.cardlinks{gap:0 12px}.format-title{font-size:1.02rem}}
 .case-item img[hidden]{display:none}
 
-.festival-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 22px;line-height:1.65}.hero-foot{gap:16px}.hero-foot a{flex-shrink:0}@media(max-width:650px){.festival-list{grid-template-columns:1fr}.hero-foot{align-items:flex-start;flex-direction:column;gap:6px}}
+.hero .credit{margin-bottom:15px}
+.hero-festivals{margin:0 20px 22px 0;border-left:2px solid var(--purple);padding-left:13px}
+.hero-festivals h2{margin:0 0 6px;font-size:.91rem;color:var(--purple)}
+.festival-list{margin:0;padding:0;list-style:none;font-size:.94rem;line-height:1.65;color:#f5edf7}
+.film-link{padding:10px 0;font-size:.9rem;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:650px){.hero-festivals{order:3;margin:0 0 16px}.hero .credit{margin-bottom:12px}}

@@ -7,9 +7,11 @@ const trailer=hero.media[0];
 const portraitPicks=['uni-journal','dr-tu','dr-chen','hua-yun'].map(project);
 
 ---
-<Base><section class="hero"><div class="wrap hero-inner"><div class="hero-copy"><div class="film-meta"><span></span>2023　／　校園歌舞短片</div><i class="english-title" lang="en">First Crush</i><h1>我的搖滾青春</h1><p class="credit">導演、編劇　劉宇軒</p><div class="actions"><a class="button lavender" href={trailer.url} data-youtube={youtubeId(trailer.url)} data-label="我的搖滾青春｜正式預告"><span aria-hidden="true">▶</span> 播放預告</a><a class="button outline" href={hero.media[1].url} target="_blank" rel="noopener noreferrer">看正片</a></div></div>
+<Base><section class="hero"><div class="wrap hero-inner"><div class="hero-copy"><div class="film-meta"><span></span>2023　／　校園歌舞短片</div><i class="english-title" lang="en">First Crush</i><h1>我的搖滾青春</h1><p class="credit">導演、編劇　劉宇軒</p>
+<section class="hero-festivals" aria-labelledby="festival-title"><h2 id="festival-title">影展放映紀錄</h2><ul class="festival-list" aria-label="影展放映紀錄">{hero.awards?.map(award=><li>{award.split('（')[0]}</li>)}</ul></section>
+<div class="actions"><a class="button lavender" href={trailer.url} data-youtube={youtubeId(trailer.url)} data-label="我的搖滾青春｜正式預告"><span aria-hidden="true">▶</span> 播放預告</a><a class="button outline" href={hero.media[1].url} target="_blank" rel="noopener noreferrer">看正片</a><a class="film-link" href={detail(hero)}>電影介紹與劇本</a></div></div>
 <div class="still"><img src={asset(hero.cover)} alt="《我的搖滾青春》劇照，熱音社樂團在舞台上演出" fetchpriority="high" width="2048" height="1365"/></div>
-<div class="hero-foot"><ul class="festival-list" aria-label="影展放映紀錄">{hero.awards?.map(award=><li>{award.split('（')[0]}</li>)}</ul><a href={detail(hero)}>電影介紹與劇本</a></div></div></section>
+</div></section>
 <section class="wrap section"><div class="heading"><h2>商業代表作</h2><a class="textlink" href="/works/">全部 {projects.length} 個作品與案例</a></div>
 <h3 class="format-title">橫式｜衛教節目與品牌形象</h3><div class="show-wide">{horizontalPicks.map(p=><Card p={p}/>)}</div>
 <h3 class="format-title next-format">直式｜品牌與醫師短影音</h3><div class="show-vertical">{portraitPicks.map(p=><Card p={p}/>)}</div></section>
