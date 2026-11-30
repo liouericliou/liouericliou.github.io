@@ -10,7 +10,7 @@ const roles=[
 const services=[['品牌廣告與形象影片','美迪婦產科','medi-clinic'],['衛教與人物短影音','問8 醫師來解惑','wen8'],['直式產品廣告','統一藥品 順暢 Plus','uni-journal'],['活動紀錄與後製','Under Armour 體育競賽','under-armour'],['導演與編劇','我的搖滾青春','first-crush'],['現場收音與混音','山中怪人','mountain-stranger']];
 ---
 <Base title="個人簡歷與接案｜劉宇軒"><section class="wrap section aboutpage"><div class="aboutlead"><div><h1 class="page-title">劉宇軒</h1><i class="aboutenglish">Yu-Hsuan Liu</i></div><div><p>{bio}</p><div class="actions"><a class="button ink" href={resume} target="_blank" rel="noopener noreferrer">完整 104 履歷</a><a class="textlink" href="#contact">洽談合作</a></div></div></div>
-<section class="resume-block"><h2>現職與相關經歷</h2><dl class="experience">{roles.map(([time,company,role,description])=><div><dt>{time}</dt><dd><b>{company}｜{role}</b>{description&&<p>{description}</p>}</dd></div>)}</dl></section>
+<div class="resume-layout"><div><section class="resume-block"><h2>現職與相關經歷</h2><dl class="experience">{roles.map(([time,company,role,description])=><div><dt>{time}</dt><dd><b>{company}｜{role}</b>{description&&<p>{description}</p>}</dd></div>)}</dl></section>
 <section class="resume-block"><h2>學歷與專長</h2><p>國立臺灣藝術大學 電影學系畢業（2017–2023）</p><p>導演、編劇、現場拍攝、剪輯、現場收音與後期聲音設計。</p></section>
-<section class="resume-block"><h2>接案範圍與代表作</h2><div class="service-list">{services.map(([s,t,id])=><a href={'/works/'+id+'/'}><b>{s}</b><span>{t}</span></a>)}</div></section>
-<section class="notes" id="contact"><h2>接案與工作邀約</h2><div class="contact-links"><a href="mailto:eric00259@gmail.com">eric00259@gmail.com</a><a href="tel:+886975000360">0975-000-360</a></div></section></section></Base>
+</div><div><section class="resume-block"><h2>接案範圍與代表作</h2><div class="service-list">{services.map(([s,t,id])=><a href={'/works/'+id+'/'}><b>{s}</b><span>{t}</span></a>)}</div></section>
+<section class="notes" id="contact"><h2>接案與工作邀約</h2><div class="contact-links"><a href="mailto:eric00259@gmail.com">eric00259@gmail.com</a><a href="tel:+886975000360">0975-000-360</a></div></section></div></div></section></Base>
