@@ -1,0 +1,14 @@
+---
+import Base from '../../layouts/Base.astro';
+import { projects,asset,youtubeId,type Project } from '../../data/portfolio';
+export function getStaticPaths(){return projects.map(p=>({params:{slug:p.slug},props:{p}}))}
+interface Props {p:Project}
+const {p}=Astro.props;
+---
+<Base title={p.title+'｜劉宇軒'} description={p.summary} cover={p.cover||undefined}><section class="wrap section detail"><a class="textlink" href="/works/">返回作品總覽</a>
+<header class="project-head"><div class="cardmeta">{p.category}{p.year&&'　／　'+p.year}</div><h1 class="page-title">{p.title}</h1><p class="byline">{p.role}</p><p>{p.summary}</p></header>
+{p.cover&&p.media.length<=3&&<img class="project-still" src={asset(p.cover)} alt={p.title+'作品封面'}/>}
+{p.media.length>0&&<div class:list={['media-list',{tiles:p.media.some(m=>m.cover)&&p.media.length>3}]}>{p.media.map(m=><a class="media-item" href={m.url} target="_blank" rel="noopener noreferrer" data-youtube={youtubeId(m.url)} data-label={p.title+'｜'+m.label} data-vertical={m.vertical}>{m.cover&&p.media.length>3&&<img class:list={{vertical:m.vertical}} src={asset(m.cover)} alt="" loading="lazy"/>}<span>{m.label}</span></a>)}</div>}
+{p.more&&<p><a class="textlink" href={p.more} target="_blank" rel="noopener noreferrer">到官方頻道或粉絲專頁看更多</a></p>}
+{p.note&&<section class="notes"><h2>導演筆記</h2><p>{p.note}</p></section>}{p.awards&&<section class="notes"><h2>影展紀錄</h2><ul>{p.awards.map(a=><li>{a}</li>)}</ul></section>}
+</section></Base>

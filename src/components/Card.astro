@@ -1,0 +1,12 @@
+---
+import { asset,detail,youtubeId,type Project } from '../data/portfolio';
+interface Props { p: Project; }
+const {p}=Astro.props;
+const first=p.media[0];
+const tag=p.category==='系統'?'系統案例':p.category==='劇本'?'閱讀原稿':'觀看作品';
+---
+<article class="card" data-category={p.category} data-script={p.media.some(m=>m.label.includes('劇本')||m.label.includes('大綱'))}>
+<a class={'cover '+(!p.cover?'typecover':'')} href={first?.url||detail(p)} target={first?'_blank':undefined} rel={first?'noopener noreferrer':undefined} data-youtube={first&&youtubeId(first.url)} data-label={p.title} data-vertical={first?.vertical} aria-label={tag+'：'+p.title}>
+{p.cover?<img src={asset(p.cover)} loading="lazy" alt={p.title+'作品封面'}/>:<span class="covertext">{p.title.split('｜').pop()}</span>}
+<span class="play" aria-hidden="true">{p.category==='劇本'?'讀':p.category==='系統'?'＋':'▶'}</span></a>
+<div class="cardmeta"><span>{p.category}</span>{p.year&&<span>{p.year}</span>}</div><h3><a href={detail(p)}>{p.title}</a></h3><p>{p.role}</p></article>

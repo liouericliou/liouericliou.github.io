@@ -1,0 +1,708 @@
+[
+  {
+    "slug": "medi-clinic",
+    "title": "美迪婦產科｜品牌形象廣告",
+    "category": "品牌廣告",
+    "role": "腳本、拍攝、剪輯",
+    "summary": "美迪婦產科 2025 年品牌形象影片。",
+    "cover": "images/commercial/medi-clinic.webp",
+    "media": [
+      {
+        "label": "觀看品牌形象影片",
+        "url": "https://youtu.be/Ys4IxzDGibs?si=5Rb4WQF6C2O_MHIX",
+        "cover": "images/commercial/medi-clinic.webp"
+      }
+    ],
+    "year": 2025
+  },
+  {
+    "slug": "wen8",
+    "title": "問8｜醫師來解惑",
+    "category": "醫療社群",
+    "role": "企劃、拍攝、剪輯",
+    "summary": "八支衛教影片，從子宮鏡檢查、子宮肌瘤到泌尿科手術評估。",
+    "cover": "images/commercial/wen8-1.webp",
+    "media": [
+      {
+        "label": "子宮鏡懶人包｜檢查與手術一次搞懂",
+        "url": "https://www.youtube.com/watch?v=vpc5DsVXHIs",
+        "cover": "images/commercial/wen8-1.webp",
+        "vertical": false
+      },
+      {
+        "label": "子宮肌瘤一定要開刀嗎？破解三大迷思",
+        "url": "https://www.youtube.com/watch?v=kpQE_fZiLSk",
+        "cover": "images/commercial/wen8-2.webp",
+        "vertical": false
+      },
+      {
+        "label": "陰莖增大手術費用｜鉅膚、玻尿酸等術式比較",
+        "url": "https://www.youtube.com/watch?v=2bQuVjS1IUg",
+        "cover": "images/commercial/wen8-3.webp",
+        "vertical": false
+      },
+      {
+        "label": "陰莖增大術該如何術前評估？",
+        "url": "https://www.youtube.com/watch?v=ZRHhdPOldew",
+        "cover": "images/commercial/wen8-4.webp",
+        "vertical": false
+      },
+      {
+        "label": "入珠安全嗎？鉅膚與入珠的風險比較",
+        "url": "https://www.youtube.com/watch?v=fP8MhDFPT6k",
+        "cover": "images/commercial/wen8-5.webp",
+        "vertical": false
+      },
+      {
+        "label": "陰莖增大術｜伴侶分享術後心得",
+        "url": "https://www.youtube.com/watch?v=l9zDHhwd7Bo",
+        "cover": "images/commercial/wen8-6.webp",
+        "vertical": false
+      },
+      {
+        "label": "龜頭增大｜玻尿酸注射有哪些風險？",
+        "url": "https://www.youtube.com/watch?v=YG-7ys810DM",
+        "cover": "images/commercial/wen8-7.webp",
+        "vertical": false
+      },
+      {
+        "label": "陰莖增大手術有哪些風險？",
+        "url": "https://www.youtube.com/watch?v=KifUtRQkwac",
+        "cover": "images/commercial/wen8-8.webp",
+        "vertical": false
+      }
+    ],
+    "more": "https://www.youtube.com/@wen8health/videos"
+  },
+  {
+    "slug": "dr-tu",
+    "title": "杜依儒醫師｜醫師短影音",
+    "category": "醫療社群",
+    "role": "現場導演、拍攝、後製",
+    "summary": "從 HPV 檢測到子宮肌瘤手術。腳本由醫師撰寫。",
+    "cover": "images/commercial/dr-tu-1.webp",
+    "media": [
+      {
+        "label": "哪些出生年次適用公費 HPV 檢測？",
+        "url": "https://www.instagram.com/reel/DaPsXSnCByQ/",
+        "cover": "images/commercial/dr-tu-1.webp",
+        "vertical": true
+      },
+      {
+        "label": "傳統抹片與薄層抹片差在哪裡？",
+        "url": "https://www.instagram.com/reel/DZr-LAgCTGz/",
+        "cover": "images/commercial/dr-tu-2.webp",
+        "vertical": true
+      },
+      {
+        "label": "10 公分的子宮肌瘤怎麼從肚臍取出？",
+        "url": "https://www.instagram.com/reel/DcN5jWnjLF-/",
+        "cover": "images/commercial/dr-tu-3.webp",
+        "vertical": true
+      },
+      {
+        "label": "子宮內膜搔刮與子宮鏡手術有什麼不同？",
+        "url": "https://www.instagram.com/reel/Db7372UlJWQ/",
+        "cover": "images/commercial/dr-tu-4.webp",
+        "vertical": true
+      },
+      {
+        "label": "健康檢查漏了哪些婦科項目？",
+        "url": "https://www.instagram.com/reel/DRjxC6YCn3n/",
+        "cover": "images/commercial/dr-tu-5.webp",
+        "vertical": true
+      },
+      {
+        "label": "單孔腹腔鏡如何剝離子宮肌瘤？",
+        "url": "https://www.instagram.com/reel/DY4HvXDDxmn/",
+        "cover": "images/commercial/dr-tu-6.webp",
+        "vertical": true
+      }
+    ],
+    "more": "https://www.instagram.com/gyndrtu/reels/"
+  },
+  {
+    "slug": "dr-yang",
+    "title": "楊佳璇醫師｜醫師短影音",
+    "category": "醫療社群",
+    "role": "現場導演、拍攝、後製",
+    "summary": "從夜尿、膀胱過動到經痛問題。腳本由醫師撰寫。",
+    "cover": "images/commercial/dr-yang-1.webp",
+    "media": [
+      {
+        "label": "尿急頻尿與脛神經電刺激治療",
+        "url": "https://www.instagram.com/reel/Da-QRq5lXRB/",
+        "cover": "images/commercial/dr-yang-1.webp",
+        "vertical": true
+      },
+      {
+        "label": "婦科超音波能檢查什麼？",
+        "url": "https://www.instagram.com/reel/DZ9REeRH49F/",
+        "cover": "images/commercial/dr-yang-2.webp",
+        "vertical": true
+      },
+      {
+        "label": "夜尿幾次需要注意？",
+        "url": "https://www.instagram.com/reel/DcPyIN1gefK/",
+        "cover": "images/commercial/dr-yang-3.webp",
+        "vertical": true
+      },
+      {
+        "label": "膀胱過動症的兩類口服藥",
+        "url": "https://www.instagram.com/reel/Debh82UAp8z/",
+        "cover": "images/commercial/dr-yang-4.webp",
+        "vertical": true
+      },
+      {
+        "label": "吃冰會讓經痛更嚴重嗎？",
+        "url": "https://www.instagram.com/reel/DbR_4DkijxN/",
+        "cover": "images/commercial/dr-yang-5.webp",
+        "vertical": true
+      },
+      {
+        "label": "腹腔鏡手術的健保器械與自費醫材",
+        "url": "https://www.instagram.com/reel/DafXwCJlWf-/",
+        "cover": "images/commercial/dr-yang-6.webp",
+        "vertical": true
+      }
+    ],
+    "more": "https://www.instagram.com/dr_michelleyang_gyn/reels/"
+  },
+  {
+    "slug": "dr-chen",
+    "title": "陳奕成醫師｜醫師短影音",
+    "category": "醫療社群",
+    "role": "現場導演、拍攝、後製",
+    "summary": "從骨齡、睡眠到孩子的飲食與運動。腳本由醫師撰寫。",
+    "cover": "images/commercial/dr-chen-1.webp",
+    "media": [
+      {
+        "label": "男孩變聲後，什麼時候該檢查骨齡？",
+        "url": "https://www.facebook.com/reel/1611369251018144",
+        "cover": "images/commercial/dr-chen-1.webp",
+        "vertical": true
+      },
+      {
+        "label": "孩子想長高，蛋白質要吃多少？",
+        "url": "https://www.facebook.com/reel/2069578910616227",
+        "cover": "images/commercial/dr-chen-2.webp",
+        "vertical": true
+      },
+      {
+        "label": "孩子早上沒胃口，早餐怎麼搭配？",
+        "url": "https://www.facebook.com/reel/1340053344609918",
+        "cover": "images/commercial/dr-chen-3.webp",
+        "vertical": true
+      },
+      {
+        "label": "男孩抽高的四個關鍵",
+        "url": "https://www.facebook.com/reel/1393261725770581",
+        "cover": "images/commercial/dr-chen-4.webp",
+        "vertical": true
+      },
+      {
+        "label": "想幫孩子長高，運動時間怎麼安排？",
+        "url": "https://www.facebook.com/reel/1008591461861155",
+        "cover": "images/commercial/dr-chen-5.webp",
+        "vertical": true
+      },
+      {
+        "label": "孩子幾點睡覺才有助長高？",
+        "url": "https://www.facebook.com/reel/1769899924387613",
+        "cover": "images/commercial/dr-chen-6.webp",
+        "vertical": true
+      }
+    ],
+    "more": "https://www.facebook.com/legocyc/reels/"
+  },
+  {
+    "slug": "dr-li",
+    "title": "李佾潔醫師｜醫師短影音",
+    "category": "醫療社群",
+    "role": "現場導演、拍攝、後製",
+    "summary": "從經痛、子宮內膜異位到婦科檢查。腳本由醫師撰寫。",
+    "cover": "images/commercial/dr-li-1.webp",
+    "media": [
+      {
+        "label": "為什麼鈣化的子宮肌瘤更難切除？",
+        "url": "https://www.facebook.com/reel/1456743316545905",
+        "cover": "images/commercial/dr-li-1.webp",
+        "vertical": true
+      },
+      {
+        "label": "經痛時大腿痠麻，可能與內膜異位症有關嗎？",
+        "url": "https://www.facebook.com/reel/2077171326220492",
+        "cover": "images/commercial/dr-li-2.webp",
+        "vertical": true
+      },
+      {
+        "label": "傳統抹片與薄式抹片怎麼選？",
+        "url": "https://www.facebook.com/reel/2134127413843957",
+        "cover": "images/commercial/dr-li-3.webp",
+        "vertical": true
+      },
+      {
+        "label": "子宮鏡與超音波有什麼不同？",
+        "url": "https://www.facebook.com/reel/1328838775756797",
+        "cover": "images/commercial/dr-li-4.webp",
+        "vertical": true
+      },
+      {
+        "label": "子宮內膜增厚需要開刀嗎？",
+        "url": "https://www.facebook.com/reel/1379681477215250",
+        "cover": "images/commercial/dr-li-5.webp",
+        "vertical": true
+      },
+      {
+        "label": "如何辨別泌尿道感染？",
+        "url": "https://www.facebook.com/reel/1512952316411825",
+        "cover": "images/commercial/dr-li-6.webp",
+        "vertical": true
+      }
+    ],
+    "more": "https://www.facebook.com/Dr.GynMIT/reels/"
+  },
+  {
+    "slug": "hua-yun",
+    "title": "華韻美妍館｜保養短影音",
+    "category": "醫療社群",
+    "role": "品牌短影音",
+    "summary": "三支直式影片，介紹磁鈦棒按摩、五行經絡養生護理及水飛梭保養。",
+    "cover": "images/commercial/hua-yun-1.webp",
+    "media": [
+      {
+        "label": "磁鈦棒深層按摩",
+        "url": "https://www.instagram.com/reel/DNDTZy8zOfq/",
+        "cover": "images/commercial/hua-yun-1.webp",
+        "vertical": true
+      },
+      {
+        "label": "五行經絡養生護理",
+        "url": "https://www.instagram.com/reel/DNugXntZtAa/",
+        "cover": "images/commercial/hua-yun-2.webp",
+        "vertical": true
+      },
+      {
+        "label": "水飛梭臉部保養",
+        "url": "https://www.instagram.com/reel/DO_T_dKk8hS/",
+        "cover": "images/commercial/hua-yun-3.webp",
+        "vertical": true
+      }
+    ],
+    "more": "https://www.instagram.com/im_urspa/reels/"
+  },
+  {
+    "slug": "hua-sheng",
+    "title": "華晟中醫｜中醫短影音",
+    "category": "醫療社群",
+    "role": "品牌短影音",
+    "summary": "以三支直式影片介紹中醫調理、穴位埋線與體重管理。",
+    "cover": "images/commercial/hua-sheng-1.webp",
+    "media": [
+      {
+        "label": "龜鹿二仙膠十全大補湯",
+        "url": "https://www.instagram.com/reel/DT4PFRFEZQM/",
+        "cover": "images/commercial/hua-sheng-1.webp",
+        "vertical": true
+      },
+      {
+        "label": "埋線塑身與穴位埋線",
+        "url": "https://www.instagram.com/reel/DOX4fWXkqh3/",
+        "cover": "images/commercial/hua-sheng-2.webp",
+        "vertical": true
+      },
+      {
+        "label": "多囊性卵巢與體重管理",
+        "url": "https://www.instagram.com/reel/DcDFlu-AGnG/",
+        "cover": "images/commercial/hua-sheng-3.webp",
+        "vertical": true
+      }
+    ],
+    "more": "https://www.instagram.com/im_urdr/reels/"
+  },
+  {
+    "slug": "gold-kirin",
+    "title": "金麟人間計畫",
+    "category": "活動紀錄與幕後",
+    "role": "企劃、拍攝、剪輯",
+    "summary": "禮儀師這群人、喪禮哥弘峻、殯奇林宗毅與佑瑄陪你走的 TikTok 內容。",
+    "cover": "images/commercial/gold-kirin.webp",
+    "media": [
+      {
+        "label": "禮儀師這群人",
+        "url": "https://www.tiktok.com/@funeralgroup?is_from_webapp=1&sender_device=pc"
+      },
+      {
+        "label": "喪禮哥弘峻",
+        "url": "https://www.tiktok.com/@fg_hongjun2?is_from_webapp=1&sender_device=pc"
+      },
+      {
+        "label": "殯奇林宗毅",
+        "url": "https://www.tiktok.com/@fg_zongyi?is_from_webapp=1&sender_device=pc"
+      },
+      {
+        "label": "佑瑄陪你走",
+        "url": "https://www.tiktok.com/@fg_youxuan?is_from_webapp=1&sender_device=pc"
+      },
+      {
+        "label": "TikTok｜金麟人間計畫",
+        "url": "https://www.tiktok.com/@gklifeplan?is_from_webapp=1&sender_device=pc"
+      },
+      {
+        "label": "YouTube｜金麟人間計畫",
+        "url": "https://youtube.com/@Gold_Kirin_Life_Plan?si=_WeMO4suH2YhbPxU"
+      }
+    ]
+  },
+  {
+    "slug": "eatgether-five-stars",
+    "title": "Eatgether｜五星評價網路廣告",
+    "category": "品牌廣告",
+    "role": "企劃、拍攝、剪輯",
+    "summary": "為交友平台製作男、女生版本，各有 15 秒與 30 秒剪輯。",
+    "cover": "images/commercial/eatgether-five-stars.webp",
+    "media": [
+      {
+        "label": "觀看廣告版本 1",
+        "url": "https://youtu.be/oWceU-eR79o",
+        "cover": "images/commercial/eatgether-five-stars.webp"
+      },
+      {
+        "label": "觀看廣告版本 2",
+        "url": "https://youtu.be/XclSeygEtRU"
+      },
+      {
+        "label": "觀看廣告版本 3",
+        "url": "https://youtu.be/RNBqilySys4"
+      },
+      {
+        "label": "觀看廣告版本 4",
+        "url": "https://youtu.be/ClHnoTnxezs"
+      }
+    ]
+  },
+  {
+    "slug": "uni-journal",
+    "title": "統一藥品｜我的健康日記 順暢Plus+ 網路廣告",
+    "category": "品牌廣告",
+    "role": "拍攝、剪輯",
+    "summary": "我的健康日記「順暢 Plus+」直式網路廣告。",
+    "cover": "images/commercial/uni-journal.webp",
+    "media": [
+      {
+        "label": "觀看網路廣告",
+        "url": "https://youtube.com/shorts/OC04hLSENAQ?feature=share",
+        "cover": "images/commercial/uni-journal.webp",
+        "vertical": true
+      }
+    ]
+  },
+  {
+    "slug": "er-guo-zhuan",
+    "title": "二鍋饌｜麻辣燙技術教學",
+    "category": "品牌廣告",
+    "role": "腳本、拍攝、剪輯",
+    "summary": "用直式短片呈現麻辣燙的製作技術。",
+    "cover": "images/commercial/er-guo-zhuan.webp",
+    "media": [
+      {
+        "label": "觀看技術教學",
+        "url": "https://youtube.com/shorts/haXlbDaHJYY?feature=share",
+        "cover": "images/commercial/er-guo-zhuan.webp",
+        "vertical": true
+      }
+    ]
+  },
+  {
+    "slug": "xin-hua-metal",
+    "title": "鑫華金屬｜形象影片",
+    "category": "品牌廣告",
+    "role": "拍攝、空拍、剪輯",
+    "summary": "以現場拍攝及空拍製作金屬產業品牌形象影片。",
+    "cover": "images/commercial/xin-hua-metal.webp",
+    "media": [
+      {
+        "label": "觀看形象影片",
+        "url": "https://youtu.be/lDsvBt8NfT8",
+        "cover": "images/commercial/xin-hua-metal.webp"
+      }
+    ]
+  },
+  {
+    "slug": "under-armour",
+    "title": "Under Armour Training Team｜體育競賽",
+    "category": "活動紀錄與幕後",
+    "role": "拍攝、剪輯",
+    "summary": "Under Armour Training Team 體育競賽紀錄。",
+    "cover": "images/commercial/under-armour.webp",
+    "media": [
+      {
+        "label": "觀看競賽影片",
+        "url": "https://youtu.be/Se-fF2hCUbs",
+        "cover": "images/commercial/under-armour.webp"
+      }
+    ]
+  },
+  {
+    "slug": "eg-yacht",
+    "title": "EG Private｜遊艇派對活動攝影",
+    "category": "活動紀錄與幕後",
+    "role": "攝影、剪輯",
+    "summary": "遊艇派對的活動成片與直式廣告版本。",
+    "cover": "images/commercial/eg-yacht.webp",
+    "media": [
+      {
+        "label": "觀看活動成片",
+        "url": "https://youtu.be/NyJ8bmwDhzA",
+        "cover": "images/commercial/eg-yacht.webp"
+      },
+      {
+        "label": "觀看廣告版",
+        "url": "https://youtube.com/shorts/eFkv3g9jhyw",
+        "vertical": true
+      }
+    ]
+  },
+  {
+    "slug": "eg-members",
+    "title": "EG Private｜會員日活動攝影",
+    "category": "活動紀錄與幕後",
+    "role": "攝影、剪輯",
+    "summary": "會員日活動紀錄與 30 秒廣告版本。",
+    "cover": "images/commercial/eg-members.webp",
+    "media": [
+      {
+        "label": "觀看活動成片",
+        "url": "https://youtu.be/1xKlAJuIM2o",
+        "cover": "images/commercial/eg-members.webp"
+      },
+      {
+        "label": "觀看 30 秒廣告版",
+        "url": "https://youtu.be/Ueva9c8pGtM"
+      }
+    ]
+  },
+  {
+    "slug": "eatgether-annual",
+    "title": "Eatgether｜年會形象影片與活動紀錄",
+    "category": "活動紀錄與幕後",
+    "role": "攝影、剪輯",
+    "summary": "Eatgether 年會影像紀錄。",
+    "cover": "images/commercial/eatgether-annual.webp",
+    "media": [
+      {
+        "label": "觀看年會影片",
+        "url": "https://youtu.be/EDLB8IseGog",
+        "cover": "images/commercial/eatgether-annual.webp"
+      }
+    ]
+  },
+  {
+    "slug": "eatgether-shorts",
+    "title": "Eatgether｜短影音廣告",
+    "category": "品牌廣告",
+    "role": "企劃、拍攝、剪輯",
+    "summary": "兩支 Eatgether 直式短影音廣告。",
+    "cover": "images/commercial/eatgether-shorts.webp",
+    "media": [
+      {
+        "label": "觀看短影音廣告 1",
+        "url": "https://youtube.com/shorts/rmf1W-E7gGE",
+        "cover": "images/commercial/eatgether-shorts.webp",
+        "vertical": true
+      },
+      {
+        "label": "觀看短影音廣告 2",
+        "url": "https://youtube.com/shorts/5peGqcTke48",
+        "vertical": true
+      }
+    ]
+  },
+  {
+    "slug": "kktv-dna",
+    "title": "KKTV《基因決定我愛你》｜幕後花絮",
+    "category": "活動紀錄與幕後",
+    "role": "剪輯",
+    "summary": "為《基因決定我愛你》剪輯十二集幕後花絮。",
+    "cover": "images/commercial/kktv-dna.webp",
+    "media": [
+      {
+        "label": "第 1 集花絮",
+        "url": "https://youtu.be/Dxq1IOAm0vo",
+        "cover": "images/commercial/kktv-dna.webp"
+      },
+      {
+        "label": "第 2 集花絮",
+        "url": "https://youtu.be/J-pPG62frWQ"
+      },
+      {
+        "label": "第 3 集花絮",
+        "url": "https://youtu.be/JWPQ9SoZN5w"
+      },
+      {
+        "label": "第 4 集花絮",
+        "url": "https://youtu.be/GH7BFdocShQ"
+      },
+      {
+        "label": "第 5 集花絮",
+        "url": "https://youtu.be/SS7-COdwzRI"
+      },
+      {
+        "label": "第 6 集花絮",
+        "url": "https://youtu.be/yR7Cn6NT-Rg"
+      },
+      {
+        "label": "第 7 集花絮",
+        "url": "https://youtu.be/j3nZm8p7J3Y"
+      },
+      {
+        "label": "第 8 集花絮",
+        "url": "https://youtu.be/B5ZvJbj2S-E"
+      },
+      {
+        "label": "第 9 集花絮",
+        "url": "https://youtu.be/sKg6hGdPPHo"
+      },
+      {
+        "label": "第 10 集花絮",
+        "url": "https://youtu.be/guw6J36onBU"
+      },
+      {
+        "label": "第 11 集花絮",
+        "url": "https://youtu.be/6rRFnVdXxPE"
+      },
+      {
+        "label": "第 12 集花絮",
+        "url": "https://youtu.be/6sPbuYWU_jM"
+      }
+    ]
+  },
+  {
+    "slug": "eatgether-motion",
+    "title": "Eatgether｜公司 Logo 片尾動畫",
+    "category": "品牌廣告",
+    "role": "After Effects 動畫製作",
+    "summary": "以 After Effects 製作 Eatgether 品牌片尾動畫。",
+    "cover": "images/commercial/eatgether-motion.webp",
+    "media": [
+      {
+        "label": "觀看片尾動畫",
+        "url": "https://youtube.com/shorts/ajaIi_QYhB8",
+        "cover": "images/commercial/eatgether-motion.webp",
+        "vertical": true
+      }
+    ]
+  },
+  {
+    "slug": "eneflex",
+    "title": "益富營養飲｜管灌配方商業影片",
+    "category": "品牌廣告",
+    "role": "剪輯、特效",
+    "summary": "益富管灌配方營養飲的品牌影片剪輯與特效。",
+    "cover": "images/commercial/eneflex.webp",
+    "media": [
+      {
+        "label": "觀看商業影片",
+        "url": "https://youtu.be/wI7_kZ7r5rw",
+        "cover": "images/commercial/eneflex.webp"
+      }
+    ]
+  },
+  {
+    "slug": "ycm",
+    "title": "永進工具機｜商業影片",
+    "category": "品牌廣告",
+    "role": "剪輯、特效",
+    "summary": "永進工具機品牌影片剪輯與特效。",
+    "cover": "images/commercial/ycm.webp",
+    "media": [
+      {
+        "label": "觀看商業影片",
+        "url": "https://youtu.be/n31NfOVVi9Y",
+        "cover": "images/commercial/ycm.webp"
+      }
+    ]
+  },
+  {
+    "slug": "taitung-radio",
+    "title": "TTDC 臺東設計中心｜台東慢波電台",
+    "category": "活動紀錄與幕後",
+    "role": "剪輯",
+    "summary": "臺東設計中心「台東慢波電台」五支節目剪輯。",
+    "cover": "images/commercial/taitung-radio.webp",
+    "media": [
+      {
+        "label": "觀看電台作品 1",
+        "url": "https://www.youtube.com/watch?v=Vio3pgClBtI&t=104s",
+        "cover": "images/commercial/taitung-radio.webp"
+      },
+      {
+        "label": "觀看電台作品 2",
+        "url": "https://www.youtube.com/watch?v=3BWYIcmjx-4"
+      },
+      {
+        "label": "觀看電台作品 3",
+        "url": "https://www.youtube.com/watch?v=4CwGcO9Miy0"
+      },
+      {
+        "label": "觀看電台作品 4",
+        "url": "https://www.youtube.com/watch?v=qp74LRkgtvs&t=171s"
+      },
+      {
+        "label": "觀看電台作品 5",
+        "url": "https://www.youtube.com/watch?v=30DxDPlbVpA"
+      }
+    ]
+  },
+  {
+    "slug": "eatgether-testimonials",
+    "title": "Eatgether｜證言式網路廣告",
+    "category": "品牌廣告",
+    "role": "剪輯",
+    "summary": "兩支 15 秒直式證言廣告。",
+    "cover": "images/commercial/eatgether-testimonials.webp",
+    "media": [
+      {
+        "label": "觀看證言廣告 1",
+        "url": "https://youtube.com/shorts/kNxpFvxZ-bU",
+        "cover": "images/commercial/eatgether-testimonials.webp",
+        "vertical": true
+      },
+      {
+        "label": "觀看證言廣告 2",
+        "url": "https://youtube.com/shorts/N_8spSHTVFQ",
+        "vertical": true
+      }
+    ]
+  },
+  {
+    "slug": "eatgether-xpark",
+    "title": "Eatgether 花花子特派員｜Xpark Vlog",
+    "category": "活動紀錄與幕後",
+    "role": "企劃、拍攝、剪輯",
+    "summary": "跟著花花子特派員走訪 Xpark，片長 6 分 13 秒。",
+    "cover": "images/commercial/eatgether-xpark.webp",
+    "media": [
+      {
+        "label": "觀看 Facebook Vlog",
+        "url": "https://www.facebook.com/1718313138388541/videos/2441903649444754",
+        "cover": "images/commercial/eatgether-xpark.webp"
+      }
+    ]
+  },
+  {
+    "slug": "eatgether-36",
+    "title": "Eatgether｜36 題心動挑戰實驗實錄",
+    "category": "活動紀錄與幕後",
+    "role": "企劃、拍攝、剪輯",
+    "summary": "以 36 道問題展開交友實驗，片長 6 分 55 秒。",
+    "cover": "images/commercial/eatgether-36.webp",
+    "media": [
+      {
+        "label": "觀看實驗實錄",
+        "url": "https://youtu.be/AXpOy_oYxCA",
+        "cover": "images/commercial/eatgether-36.webp"
+      }
+    ]
+  }
+]

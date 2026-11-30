@@ -1,0 +1,6 @@
+---
+import Base from '../layouts/Base.astro';
+import {bio,resume} from '../data/portfolio';
+const services=[['品牌廣告與形象影片','美迪婦產科','medi-clinic'],['衛教與醫師短影音','問8 醫師來解惑','wen8'],['活動紀錄與後製','Under Armour 體育競賽','under-armour'],['導演與編劇','我的搖滾青春','first-crush'],['現場收音與混音','山中怪人','mountain-stranger']];
+---
+<Base title="關於我與接案｜劉宇軒"><section class="wrap section aboutpage"><div class="aboutlead"><div><h1 class="page-title">劉宇軒</h1><i class="aboutenglish">Yu-Hsuan Liu</i></div><p>{bio}</p></div><h2>接案範圍</h2><div class="service-list">{services.map(([s,t,id])=><a href={'/works/'+id+'/'}><b>{s}</b><span>{t}</span></a>)}</div><section class="notes"><h2>工作經歷</h2><p><b>牛蛙股份有限公司｜影音企劃</b><br/>製作四位醫師的社群短片、問8 衛教影片與美迪形象廣告，也開發 LINE 對話及藥局報表功能。</p><p>另曾任錨點影音特約影音企劃、金麟生命影音企劃編導。</p></section><section class="notes" id="contact"><h2>合作與聯絡</h2><div class="contact-links"><a href="mailto:eric00259@gmail.com">eric00259@gmail.com</a><a href="tel:+886975000360">0975-000-360</a></div><a class="button ink" href={resume} target="_blank" rel="noopener noreferrer">查看 104 履歷</a></section></section></Base>

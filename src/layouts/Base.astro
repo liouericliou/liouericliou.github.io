@@ -1,0 +1,30 @@
+---
+import '../styles/site.css';
+import { asset } from '../data/portfolio';
+interface Props { title?: string; description?: string; cover?: string; }
+const {title='劉宇軒｜導演・編劇・影像作品集',description='劉宇軒的電影、商業影像與劇本作品集。觀看《我的搖滾青春》預告、醫療衛教與品牌影像。',cover='images/film/first-crush.webp'}=Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+---
+<!doctype html><html lang="zh-Hant-TW"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="theme-color" content="#140f18"/><title>{title}</title><meta name="description" content={description}/><link rel="canonical" href={canonical}/><meta property="og:title" content={title}/><meta property="og:description" content={description}/><meta property="og:url" content={canonical}/><meta property="og:image" content={new URL(asset(cover),Astro.site)}/></head>
+<body><a class="skip" href="#main">跳到內容</a><header class="mast"><div class="wrap bar"><a class="brand" href="/"><b>劉宇軒</b><span>YU-HSUAN LIU</span></a><nav aria-label="主選單"><a href="/works/" aria-current={Astro.url.pathname.startsWith('/works/')?'page':undefined}>作品總覽</a><a href="/about/" aria-current={Astro.url.pathname==='/about/'?'page':undefined}>關於我</a><a class="navcontact" href="/about/#contact">接案聯絡</a></nav></div></header><main id="main"><slot/></main>
+<footer><div class="wrap foot"><a class="brand" href="/"><b>劉宇軒</b><span>YU-HSUAN LIU</span></a><a href="/works/">作品總覽</a><a href="/about/#contact">接案聯絡</a><a class="top" href="#main">回頂端 ↑</a></div></footer>
+<dialog id="cinema" aria-labelledby="player-title"><div class="dialoghead"><strong id="player-title">播放影片</strong><button id="close-player" aria-label="關閉播放器">關閉 ×</button></div><div id="video-slot"></div><a id="original" target="_blank" rel="noopener noreferrer">在 YouTube 觀看原片</a></dialog>
+<script>
+const dialogue=document.querySelector<HTMLDialogElement>('#cinema')!;
+const slot=document.querySelector<HTMLElement>('#video-slot')!;
+let trigger: HTMLElement | null=null;
+document.addEventListener('click', e=>{
+ const a=e.target instanceof Element?e.target.closest<HTMLAnchorElement>('a[data-youtube]'):null;
+ if(!a||!(e instanceof MouseEvent)||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||!dialogue.showModal)return;
+ e.preventDefault();trigger=a;
+ const frame=document.createElement('iframe');
+ frame.src='https://www.youtube-nocookie.com/embed/'+encodeURIComponent(a.dataset.youtube!)+'?autoplay=1&rel=0';
+ frame.title=a.dataset.label||'播放影片';frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';frame.allowFullscreen=true;
+ slot.classList.toggle('portrait',a.dataset.vertical==='true');slot.replaceChildren(frame);
+ document.querySelector<HTMLElement>('#player-title')!.textContent=frame.title;
+ document.querySelector<HTMLAnchorElement>('#original')!.href=a.href;dialogue.showModal();
+});
+document.querySelector('#close-player')!.addEventListener('click',()=>dialogue.close());
+dialogue.addEventListener('click',e=>{if(e.target===dialogue)dialogue.close()});
+dialogue.addEventListener('close',()=>{slot.replaceChildren();trigger?.focus()});
+</script></body></html>
