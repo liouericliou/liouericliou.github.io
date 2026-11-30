@@ -15,4 +15,4 @@ const series=p.media.length>1&& !['電影','劇本'].includes(p.category);
 {image?<img src={image} loading="lazy" alt={p.title+'作品封面'}/>:<span class="covertext">{p.title.split('｜').pop()}</span>}
 <span class="play" aria-hidden="true">{p.category==='劇本'?'讀':internal?'＋':'▶'}</span></a>
 <div class="cardmeta"><span>{p.category}</span>{p.year&&<span>{p.year}</span>}</div><h3><a href={detail(p)}>{p.title}</a></h3><p>{p.role}</p>
-<div class="cardlinks"><a href={detail(p)}>{directory?'查看金麟各專頁':series?'看系列選片（'+p.media.length+' 支）':'作品介紹'}</a>{p.more&&<a href={p.more} target="_blank" rel="noopener noreferrer">到 {platform(p.more)} 看全部</a>}</div></article>
+<div class="cardlinks"><a href={detail(p)}>{directory?'查看金麟各專頁':series?'看系列選片':'作品介紹'}</a>{p.more&&<a href={p.more} target="_blank" rel="noopener noreferrer">到 {platform(p.more)} 看全部</a>}</div></article>
