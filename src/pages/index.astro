@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Card from '../components/Card.astro';
-import {project,asset,detail,youtubeId,bio,horizontalPicks} from '../data/portfolio';
+import {project,asset,detail,youtubeId,bio,horizontalPicks,categories} from '../data/portfolio';
 const hero=project('first-crush');
 const trailer=hero.media[0];
 const portraitPicks=['uni-journal','dr-tu','dr-chen','hua-yun'].map(project);
@@ -13,7 +13,7 @@ const portraitPicks=['uni-journal','dr-tu','dr-chen','hua-yun'].map(project);
 <div class="still"><img src={asset(hero.cover)} alt="《我的搖滾青春》劇照，熱音社樂團在舞台上演出" fetchpriority="high" width="2048" height="1365"/></div>
 </div></section>
 <section class="wrap section"><div class="heading"><h2>商業代表作</h2><a class="textlink" href="/works/">看更多作品</a></div>
-<h3 class="format-title">橫式｜衛教節目與品牌形象</h3><div class="show-wide">{horizontalPicks.map(p=><Card p={p}/>)}</div>
+<h3 class="format-title">橫式｜衛教、品牌形象與生命禮儀</h3><div class="show-wide">{horizontalPicks.map(p=><Card p={p}/>)}</div>
 <h3 class="format-title next-format">直式｜品牌與醫師短影音</h3><div class="show-vertical">{portraitPicks.map(p=><Card p={p}/>)}</div></section>
-<section class="archive-band"><div class="wrap section"><div class="heading"><h2>全部作品</h2><a class="button ink" href="/works/">打開完整作品集</a></div><div class="collection">{['品牌廣告','醫療社群','活動紀錄與幕後','電影','劇本','系統'].map(c=><a href={'/works/?category='+encodeURIComponent(c)}>{c}</a>)}</div></div></section>
+<section class="archive-band"><div class="wrap section"><div class="heading"><h2>全部作品</h2><a class="button ink" href="/works/">打開完整作品集</a></div><div class="collection">{categories.slice(1).map(c=><a href={'/works/?category='+encodeURIComponent(c)}>{c}</a>)}</div></div></section>
 <section class="wrap section about-blurb"><h2>劉宇軒｜簡歷</h2><div><p>{bio}</p><div class="actions"><a class="textlink" href="/about/">學經歷與技能</a><a class="textlink" href="/about/#contact">談合作</a></div></div></section></Base>

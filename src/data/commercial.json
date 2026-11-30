@@ -322,35 +322,218 @@
   },
   {
     "slug": "gold-kirin",
-    "title": "金麟人間計畫",
-    "category": "活動紀錄與幕後",
+    "title": "金麟人間計畫｜生命禮儀長影音",
+    "category": "生命禮儀",
     "role": "企劃、拍攝、剪輯",
-    "summary": "禮儀師這群人、喪禮哥弘峻、殯奇林宗毅與佑瑄陪你走的 TikTok 內容。",
-    "cover": "images/commercial/gold-kirin.webp",
+    "summary": "從親人在家過世的處理流程，到做七、封釘與合爐，這些節目整理了家屬在治喪期間常遇到的問題。",
+    "cover": "images/commercial/gold-kirin-qRFlP6cTWr4.webp",
     "media": [
       {
-        "label": "禮儀師這群人",
-        "url": "https://www.tiktok.com/@funeralgroup?is_from_webapp=1&sender_device=pc"
+        "label": "【治喪懶人包】親人在家過世該如何處理？90%的人都不知道！親人過世後續處理",
+        "url": "https://www.youtube.com/watch?v=qRFlP6cTWr4",
+        "cover": "images/commercial/gold-kirin-qRFlP6cTWr4.webp"
       },
       {
-        "label": "喪禮哥弘峻",
-        "url": "https://www.tiktok.com/@fg_hongjun2?is_from_webapp=1&sender_device=pc"
+        "label": "服喪期間十大禁忌！香火中斷會發生什麼事？連神佛都不能拜？！【禁忌之謎】",
+        "url": "https://www.youtube.com/watch?v=askpfBryJmk",
+        "cover": "images/commercial/gold-kirin-askpfBryJmk.webp"
       },
       {
-        "label": "殯奇林宗毅",
-        "url": "https://www.tiktok.com/@fg_zongyi?is_from_webapp=1&sender_device=pc"
+        "label": "什麼是燒庫錢？庫錢到底要燒多少？竟然早已註定！【禮儀大哉問】",
+        "url": "https://www.youtube.com/watch?v=oBvl0GXHZQo",
+        "cover": "images/commercial/gold-kirin-oBvl0GXHZQo.webp"
       },
       {
-        "label": "佑瑄陪你走",
-        "url": "https://www.tiktok.com/@fg_youxuan?is_from_webapp=1&sender_device=pc"
+        "label": "做七要準備什麼？頭七滿七有什麼不一樣！？【治喪懶人包】",
+        "url": "https://www.youtube.com/watch?v=8BGU4xUhWa4",
+        "cover": "images/commercial/gold-kirin-8BGU4xUhWa4.webp"
       },
       {
-        "label": "TikTok｜金麟人間計畫",
-        "url": "https://www.tiktok.com/@gklifeplan?is_from_webapp=1&sender_device=pc"
+        "label": "【禮儀大哉問】手尾錢正確用法！Google最常見的手尾錢問題",
+        "url": "https://www.youtube.com/watch?v=PZtleg1u0gc",
+        "cover": "images/commercial/gold-kirin-PZtleg1u0gc.webp"
       },
       {
-        "label": "YouTube｜金麟人間計畫",
-        "url": "https://youtube.com/@Gold_Kirin_Life_Plan?si=_WeMO4suH2YhbPxU"
+        "label": "【禮儀大哉問】封釘該怎麼做？紅包要包多少？Google最常見的封釘問題",
+        "url": "https://www.youtube.com/watch?v=nWrHZfv8ycQ",
+        "cover": "images/commercial/gold-kirin-nWrHZfv8ycQ.webp"
+      },
+      {
+        "label": "親人過世如何安排身後事？5分鐘看懂治喪六步驟【治喪懶人包】",
+        "url": "https://www.youtube.com/watch?v=fspAcBrtuO8",
+        "cover": "images/commercial/gold-kirin-fspAcBrtuO8.webp"
+      },
+      {
+        "label": "合爐在做什麼？又要怎麼合？Google最常見的合爐問題【禮儀大哉問】",
+        "url": "https://www.youtube.com/watch?v=llws1lL8Tm4",
+        "cover": "images/commercial/gold-kirin-llws1lL8Tm4.webp"
+      }
+    ],
+    "related": [
+      "gold-kirin-youxuan",
+      "gold-kirin-hongjun",
+      "gold-kirin-zongyi"
+    ]
+  },
+  {
+    "slug": "gold-kirin-youxuan",
+    "title": "佑瑄陪你走｜禮儀師短影音",
+    "category": "生命禮儀",
+    "role": "企劃、拍攝、剪輯",
+    "summary": "佑瑄從第一線經驗談起，分享醫院往生室的工作與家屬常問的喪禮習俗。",
+    "cover": "images/commercial/gold-kirin-C76XQj-SxOT.webp",
+    "media": [
+      {
+        "label": "人死後不能碰！手賤碰到要怎麼辦？",
+        "url": "https://www.instagram.com/reel/C76XQj-SxOT/",
+        "cover": "images/commercial/gold-kirin-C76XQj-SxOT.webp",
+        "vertical": true
+      },
+      {
+        "label": "最小往生者",
+        "url": "https://www.instagram.com/reel/C8eUB0LSHn-/",
+        "cover": "images/commercial/gold-kirin-C8eUB0LSHn-.webp",
+        "vertical": true
+      },
+      {
+        "label": "殯葬業真的賺很大因為成長物價！✌️",
+        "url": "https://www.instagram.com/reel/C84KIKFy-OF/",
+        "cover": "images/commercial/gold-kirin-C84KIKFy-OF.webp",
+        "vertical": true
+      },
+      {
+        "label": "再捨不得也不能放家裡吹冷氣啊⋯ 尤其現在夏天這麼熱💦",
+        "url": "https://www.instagram.com/reel/C9cbpozS4EZ/",
+        "cover": "images/commercial/gold-kirin-C9cbpozS4EZ.webp",
+        "vertical": true
+      },
+      {
+        "label": "直擊醫院太平間洗S台！進入歷史的一刻⏰",
+        "url": "https://www.instagram.com/reel/C9fAYbjyZxn/",
+        "cover": "images/commercial/gold-kirin-C9fAYbjyZxn.webp",
+        "vertical": true
+      },
+      {
+        "label": "孕婦可以出席喪禮嗎？有哪些注意事項？",
+        "url": "https://www.instagram.com/reel/C9r4VsuSSEZ/",
+        "cover": "images/commercial/gold-kirin-C9r4VsuSSEZ.webp",
+        "vertical": true
+      }
+    ]
+  },
+  {
+    "slug": "gold-kirin-hongjun",
+    "title": "喪禮哥弘峻｜禮儀師短影音",
+    "category": "生命禮儀",
+    "role": "企劃、拍攝、剪輯",
+    "summary": "跟弘峻看入殮與傳統棺木，也聽他聊告別式之後，家裡的遺照該怎麼處理。",
+    "cover": "images/commercial/gold-kirin-C7v0nQdpPF2.webp",
+    "media": [
+      {
+        "label": "喪禮結束遺照要留著嗎？",
+        "url": "https://www.instagram.com/reel/C7v0nQdpPF2/",
+        "cover": "images/commercial/gold-kirin-C7v0nQdpPF2.webp",
+        "vertical": true
+      },
+      {
+        "label": "燒炭自殺屍體是粉紅的嗎？",
+        "url": "https://www.instagram.com/reel/C73ds3OIGG3/",
+        "cover": "images/commercial/gold-kirin-C73ds3OIGG3.webp",
+        "vertical": true
+      },
+      {
+        "label": "殯葬業都黑道在開的嗎？",
+        "url": "https://www.instagram.com/reel/C8I6-9QPOCV/",
+        "cover": "images/commercial/gold-kirin-C8I6-9QPOCV.webp",
+        "vertical": true
+      },
+      {
+        "label": "最難處理的大體會是什麼？",
+        "url": "https://www.instagram.com/reel/C8ZH7Twp-4Q/",
+        "cover": "images/commercial/gold-kirin-C8ZH7Twp-4Q.webp",
+        "vertical": true
+      },
+      {
+        "label": "頭七親人回家不是迷信是真的！？",
+        "url": "https://www.instagram.com/reel/C8eTHe3p04G/",
+        "cover": "images/commercial/gold-kirin-C8eTHe3p04G.webp",
+        "vertical": true
+      },
+      {
+        "label": "為什麼要喊火來了快跑？",
+        "url": "https://www.instagram.com/reel/C8l-Lalt1-q/",
+        "cover": "images/commercial/gold-kirin-C8l-Lalt1-q.webp",
+        "vertical": true
+      },
+      {
+        "label": "出殯棺材超多！跟著我去入殮",
+        "url": "https://www.instagram.com/reel/C8vruG6SzjR/",
+        "cover": "images/commercial/gold-kirin-C8vruG6SzjR.webp",
+        "vertical": true
+      },
+      {
+        "label": "殭屍從這出來的！傳統土葬棺木",
+        "url": "https://www.instagram.com/reel/C8vsFLiyee8/",
+        "cover": "images/commercial/gold-kirin-C8vsFLiyee8.webp",
+        "vertical": true
+      }
+    ]
+  },
+  {
+    "slug": "gold-kirin-zongyi",
+    "title": "殯奇林宗毅｜禮儀師短影音",
+    "category": "生命禮儀",
+    "role": "企劃、拍攝、剪輯",
+    "summary": "宗毅帶觀眾看往生室的祝禱空間，聊遺物整理、環保葬，以及告別式現場的突發狀況。",
+    "cover": "images/commercial/gold-kirin-C73awrDSQxd.webp",
+    "media": [
+      {
+        "label": "往生室的祝禱室有這功能！",
+        "url": "https://www.instagram.com/reel/C73awrDSQxd/",
+        "cover": "images/commercial/gold-kirin-C73awrDSQxd.webp",
+        "vertical": true
+      },
+      {
+        "label": "淨身上萬具Ｓ體！直擊洗Ｓ台",
+        "url": "https://www.instagram.com/reel/C76MjjiP4DP/",
+        "cover": "images/commercial/gold-kirin-C76MjjiP4DP.webp",
+        "vertical": true
+      },
+      {
+        "label": "火化前遺照留不留？",
+        "url": "https://www.instagram.com/reel/C73YjFfiiYq/",
+        "cover": "images/commercial/gold-kirin-C73YjFfiiYq.webp",
+        "vertical": true
+      },
+      {
+        "label": "告別式大停電超驚慌！",
+        "url": "https://www.instagram.com/reel/C76NytrymgP/",
+        "cover": "images/commercial/gold-kirin-C76NytrymgP.webp",
+        "vertical": true
+      },
+      {
+        "label": "遺物整理師到底在做什麼呢？",
+        "url": "https://www.instagram.com/reel/C8Eh0MNvhSw/",
+        "cover": "images/commercial/gold-kirin-C8Eh0MNvhSw.webp",
+        "vertical": true
+      },
+      {
+        "label": "家人去世多久能去朋友家？",
+        "url": "https://www.instagram.com/reel/C8HIGZePzI_/",
+        "cover": "images/commercial/gold-kirin-C8HIGZePzI_.webp",
+        "vertical": true
+      },
+      {
+        "label": "人剛往生不要碰！",
+        "url": "https://www.instagram.com/reel/C8JsImlv3Yh/",
+        "cover": "images/commercial/gold-kirin-C8JsImlv3Yh.webp",
+        "vertical": true
+      },
+      {
+        "label": "骨灰隨便撒？",
+        "url": "https://www.instagram.com/reel/C8WhOcVSWds/",
+        "cover": "images/commercial/gold-kirin-C8WhOcVSWds.webp",
+        "vertical": true
       }
     ]
   },
