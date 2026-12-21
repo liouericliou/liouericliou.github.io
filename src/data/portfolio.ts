@@ -7,8 +7,42 @@ export type Project = {
   cover: string; media: Media[]; year?: number; awards?: string[]; note?: string; more?: string; related?: string[];
 };
 const systems: Project[] = [
-  {slug:'line-ai',title:'瘦瘦針網｜LINE 對話',category:'系統',role:'AI 對話功能開發',summary:'在既有的 LINE 官方帳號加入 AI 對話功能，讓使用者可以直接在 LINE 收到自動回覆。',cover:'',media:[]},
-  {slug:'pap-reports',title:'PAP｜藥局報表後台',category:'系統',role:'資料庫串接、後台開發',summary:'串接既有 PrEP PAP 藥單管理系統的資料庫，另行開發獨立後台，處理資料計算、報表產生與寄送。',cover:'',media:[]},
+  {
+    slug: 'line-ai',
+    title: '瘦瘦針網｜LINE 客服自動化',
+    category: '系統',
+    role: '專案主導、真機驗收與交接',
+    summary: '在既有 LINE 官方帳號導入 AI 問題分類。一般問題使用核可回覆，個人醫療問題交由真人接手。完成正式上線後交接維運。',
+    cover: '',
+    media: [],
+  },
+  {
+    slug: 'pap-reports',
+    title: 'PAP｜季報報表網站',
+    category: '系統',
+    role: '技術方案、規格決策與測試站驗收',
+    summary: '主導獨立季報網站的方案與驗收。透過唯讀資料串接產出季報與 Excel，並以歷史資料核對計算結果。測試站開發與驗收中。',
+    cover: '',
+    media: [],
+  },
+  {
+    slug: 'wen8-seo-geo',
+    title: '問8｜官網 SEO／GEO 改版',
+    category: '系統',
+    role: '規格決策、審查協調與上線把關',
+    summary: '推動文章問答與醫師審閱資訊的改版，讓編輯能在後台維護欄位，並由文章頁輸出問答與結構化標記。已分階段上線。',
+    cover: '',
+    media: [],
+  },
+  {
+    slug: 'autocut',
+    title: '口播影片｜自動剪輯工作流程',
+    category: '系統',
+    role: '需求規格、實測與實際交片',
+    summary: '提出口播影片的轉寫、字幕校正與片段整理需求。自動產出可用剪映開啟的剪輯草稿，實際用在影片交付流程。',
+    cover: '',
+    media: [],
+  },
   {slug:'pharmacy-ai',title:'藥局 AI 功能',category:'系統',role:'功能開發中',summary:'以藥局已採用的 POS 與健保申報系統為基礎，從零開發新的 AI 功能。目前仍在開發中。',cover:'',media:[]}
 ];
 export const projects: Project[] = [films[0], ...commercial, ...films.slice(1), ...systems];
