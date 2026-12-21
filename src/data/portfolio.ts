@@ -60,8 +60,8 @@ export function youtubeId(url: string) {
   if (/^(www\.|m\.)?youtube\.com$/.test(u.hostname))
     return u.searchParams.get('v') || u.pathname.match(/^\/(?:shorts|embed)\/([^/]+)/)?.[1];
 }
-export const resume = 'https://pda.104.com.tw/profile/share/iaxtjHSXLBBP3Dg9x7g3Cpydyvsijxl2';
-export const bio = '我是劉宇軒，畢業於臺藝大電影學系，做導演、編劇，也做聲音和剪輯。現在在牛蛙擔任影音企劃，拍醫療衛教、品牌廣告與人物短影音。';
+export const resume = 'https://pda.104.com.tw/profile/share/jMxcqzPtr2f4tFnDvMJRrX9bK3epRyWx';
+export const bio = '我是劉宇軒，畢業於臺藝大電影學系。我做影音企劃與內容行銷，曾參與社群成長、EDM 和 App 活動。現在在牛蛙負責醫療影音，並與同事合作執行 Meta 廣告投放。';
 
 export const horizontalPicks = ['wen8', 'medi-clinic', 'gold-kirin'].map(project);
 export const portraitPicks = ['uni-journal', 'dr-tu', 'dr-yang', 'dr-chen', 'dr-li'].map(project);
