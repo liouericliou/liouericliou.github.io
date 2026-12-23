@@ -3,8 +3,40 @@ import { asset, youtubeId } from '../data/portfolio';
 import type { CaseEvidence } from '../data/evidence';
 
 interface Props { data: CaseEvidence; }
-const { metrics, details, source, examples, flow } = Astro.props.data;
+const { metrics, details, source, examples, flow, comparison, tactics } = Astro.props.data;
+const reduction = comparison && Math.round((1 - comparison.after.index / comparison.before.index) * 100);
 ---
+{comparison && <figure class="case-comparison" aria-labelledby="comparison-title">
+  <div class="comparison-body">
+    <div>
+      <h2 id="comparison-title">{comparison.metric}</h2>
+      <p class="comparison-rate">約降 <strong>{reduction}<span>%</span></strong></p>
+      <p class="comparison-period">{comparison.period}</p>
+    </div>
+    <div class="comparison-chart">
+      <p>相對成本指數（{comparison.before.month}＝{comparison.before.index}）</p>
+      <dl>
+        {[comparison.before, comparison.after].map(({ month, index }, i) =>
+          <div class:list={['comparison-row', { 'comparison-row-after': i === 1 }]}>
+            <dt>{month}</dt>
+            <dd><span class="comparison-track" aria-hidden="true"><span style={{ width: index + '%' }}></span></span><strong>{index}</strong></dd>
+          </div>
+        )}
+      </dl>
+    </div>
+  </div>
+  <figcaption>{comparison.context}</figcaption>
+</figure>}
+{tactics && <section class="case-group case-tactics" aria-labelledby="tactics-title">
+  <h2 id="tactics-title">{tactics.title}</h2>
+  <div class="tactic-grid">
+    {tactics.items.map(({ title, destination, measurement }) => <article>
+      <h3>{title}</h3>
+      <p class="tactic-destination">{destination}</p>
+      <p>{measurement}</p>
+    </article>)}
+  </div>
+</section>}
 {metrics?.length && <section class="case-group" aria-labelledby="results-title">
   <h2 id="results-title">成效</h2>
   <dl class="case-metrics">
@@ -30,6 +62,5 @@ const { metrics, details, source, examples, flow } = Astro.props.data;
   <div class="case-flow">
     <p>{flow.input}</p>
     <ul>{flow.outcomes.map(outcome => <li>{outcome}</li>)}</ul>
-    {flow.review && <p class="case-flow-review">{flow.review}</p>}
   </div>
 </section>}

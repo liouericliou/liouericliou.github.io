@@ -21,7 +21,18 @@ export interface CaseEvidence {
   source?: { label: string; url: string };
   examples?: { title: string; summary: string; items: Example[] };
   clipResults?: Record<string, string>;
-  flow?: { title: string; input: string; outcomes: string[]; review?: string };
+  flow?: { title: string; input: string; outcomes: string[] };
+  comparison?: {
+    metric: string;
+    period: string;
+    before: { month: string; index: number };
+    after: { month: string; index: number };
+    context: string;
+  };
+  tactics?: {
+    title: string;
+    items: { title: string; destination: string; measurement: string }[];
+  };
 }
 
 export const evidence: Partial<Record<string, CaseEvidence>> = {
@@ -77,14 +88,19 @@ export const evidence: Partial<Record<string, CaseEvidence>> = {
     },
   },
   'meta-ads': {
-    flow: {
-      title: '投放策略示意',
-      input: '同一個婦科衛教主題，依成效目標與廣告目的地分成兩組。',
-      outcomes: [
-        '貼文互動｜廣告導到 Reels 本身，追蹤貼文互動和每次互動成本。',
-        '導向個人檔案｜另一組把受眾帶到 IG 個人檔案，報表另行檢視 Meta 歸因的 Facebook 粉專按讚。',
+    comparison: {
+      metric: '每個 FB 粉專按讚的平均成本',
+      period: '單一醫師案例｜2026 年 8–9 月整月比較',
+      before: { month: '8 月', index: 100 },
+      after: { month: '9 月', index: 30 },
+      context: '資料為 Meta 廣告月報的歸因結果。期間也調整了活動目標、素材與預算。',
+    },
+    tactics: {
+      title: '同一衛教主題，分成兩組投放',
+      items: [
+        { title: 'Reels 貼文互動', destination: '導到衛教貼文本身', measurement: '追蹤貼文互動次數，並比較每次互動成本。' },
+        { title: 'IG 個人檔案導流', destination: '導向醫師的 IG 個人檔案', measurement: '另行核對 Meta 歸因的 FB 粉專按讚。IG 新增追蹤以帳號洞察為準。' },
       ],
-      review: '我與同事共同執行投放，逐素材核對廣告目的地、花費和成果，再討論後續調整。這次報表中，導向 IG 檔案的活動記到較多 Facebook 粉專按讚。IG 新增追蹤需要另外的洞察數據才能核對。',
     },
   },
   'line-ai': {
