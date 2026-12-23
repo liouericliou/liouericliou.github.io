@@ -87,3 +87,4 @@
   .comparison-body{grid-template-columns:1fr;gap:14px}
   .tactic-grid{grid-template-columns:1fr;gap:10px}
 }
+.detail:has(.geo) .project-head .page-title{font-size:clamp(1.32rem,6.1vw,3.4rem)}

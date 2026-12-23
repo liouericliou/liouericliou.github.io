@@ -30,9 +30,10 @@ const systems: Project[] = [
     slug: 'wen8-seo-geo',
     title: '問8｜官網 SEO／GEO 改版',
     category: '系統',
-    role: '規格決策、審查協調與上線把關',
-    summary: '推動文章問答與醫師審閱資訊的改版，讓編輯能在後台維護欄位，並由文章頁輸出問答與結構化標記。已分階段上線。',
-    cover: '',
+    role: '規劃審閱醫師欄位、協調審查與分階段上線',
+    summary: '從一篇產後漏尿衛教文章開始，我和團隊把讀者常問的問題整理到文末，也讓編輯能在後台維護問答與審閱醫師資料。',
+    year: 2026,
+    cover: 'images/wen8/article.png',
     media: [],
   },
   {

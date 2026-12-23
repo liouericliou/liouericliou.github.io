@@ -1,0 +1,93 @@
+---
+const article = 'https://tw.wen8health.com/article/postpartum-incontinence-treatment-guide';
+const fields = [
+  ['常見問答', '一篇可填多組問題與答案，發布後自動排在文末。'],
+  ['審閱醫師', '連結醫師資料，讓文章能分別標示撰文者和審閱者。'],
+  ['關鍵字', '編輯依文章內容選詞，系統寫入網頁的關鍵字欄位。'],
+  ['置頂', '編輯可以指定重點文章。文章列表也改為依發布時間排序。'],
+];
+---
+<div class="geo">
+  <section class="scope" aria-label="改版規模">
+    <div><strong>380</strong> 題<p>常見問答｜共 63 篇</p></div>
+    <div><strong>1,465</strong> 篇<p>已補上關鍵字的文章</p></div>
+    <small>問8 全站內容統計　／　2026 年 12 月 23 日</small>
+  </section>
+  <section class="story">
+    <div>
+      <b>01　讀者看到的改變</b>
+      <h2>「產後漏尿會自己好嗎？」</h2>
+      <p>這是蘇軒醫師這篇衛教文章的第一個常見問題。原本文章沒有獨立的問答區。改版後，讀者滑到文末就能逐題看回答。</p>
+      <p>我們先用這篇文章試做 11 題，從症狀、運動到療程費用。驗收時，我關心的是同一題在編輯後台、手機畫面和網頁原始碼裡能不能對得起來。</p>
+      <a href={article} target="_blank" rel="noopener noreferrer" class="textlink">到問8 看原文與 11 題問答 ↗</a>
+    </div>
+    <figure>
+      <a href="/images/wen8/faq.png" target="_blank" rel="noopener noreferrer"><img src="/images/wen8/faq.png" width="780" height="1688" alt="問8 手機版文章文末，第一題是產後漏尿會自己好嗎，第二題是怎麼知道我的骨盆底肌夠不夠力"/></a>
+      <figcaption>文末問答實際畫面 · 點圖放大</figcaption>
+    </figure>
+  </section>
+  <section>
+    <b>02　編輯怎麼維護</b>
+    <h2>新增四個欄位，編輯就能自行更新文章</h2>
+    <p>我決定把審閱醫師獨立成一個欄位，協調規格審查，並確認兩階段上線。改版後，編輯在後台填寫就能更新文章，不必每篇都請工程師改程式。</p>
+    <dl>{fields.map(([field,desc])=><div><dt>{field}</dt><dd>{desc}</dd></div>)}</dl>
+  </section>
+  <section>
+    <b>03　搜尋系統讀到的資料</b>
+    <h2>同一份問答，也寫進網頁原始碼</h2>
+    <p>這次做的 GEO（生成式引擎優化），是把誰寫的、誰審閱、文章回答哪些問題，整理成搜尋引擎和 AI 工具可以辨識的資料。讀者看到的問答和程式讀取的資料共用同一份內容。</p>
+    <div class="markup">
+      <p>蘇軒醫師文章　／　結構化資料節錄</p>
+      <div><code>MedicalWebPage</code>醫療網頁，含作者、全文及更新日期</div>
+      <div><code>reviewedBy</code>蘇軒醫師 · 婦產科</div>
+      <div><code>FAQPage</code>11 題問答，第一題為「產後漏尿會自己好嗎？」</div>
+    </div>
+    <details>
+      <summary>查看第一題的實際 JSON-LD 資料</summary>
+      <pre>{JSON.stringify({"@type":"Question","name":"產後漏尿會自己好嗎？","acceptedAnswer":{"@type":"Answer","text":"部分產後漏尿會隨著身體恢復逐漸改善；但如果持續數週至數月、越來越明顯，或已經影響生活品質，建議就醫評估產後漏尿治療，不要一直忍耐。"}},null,2)}</pre>
+    </details>
+  </section>
+  <section>
+    <b>04　上線後怎麼確認</b>
+    <h2>先驗證一篇，再分批補上其他文章</h2>
+    <p>9 月 2 日先上線後台欄位和文章標記。示範文章連續 24 小時通過 144 輪檢查，9 月 4 日再加入全文標記、調整文章排序，團隊接著分批補齊內容。</p>
+    <aside><strong>連續 16 天抽查通過</strong>
+      <p>9 月 7 日起每天自動抽查 20 篇，檢查問答、關鍵字和置頂狀態，異常才通知。12 月 8 日至 23 日的巡站紀錄均通過。</p>
+    </aside>
+    <p class="caption">資料來自 2026 年改版驗收與巡站紀錄。搜尋流量和 AI 引用率仍需另行追蹤。</p>
+    <a href="/works/wen8/" class="textlink">延伸作品　問8 衛教影音與寶健提案 →</a>
+  </section>
+</div>
+<style>
+.geo{max-width:960px;line-height:1.8}
+section+section{margin-top:clamp(32px,5vw,56px);border-top:1px solid var(--line);padding-top:26px}
+h2{font:700 clamp(1.4rem,2.65vw,2rem)/1.45 var(--serif);margin:8px 0 14px;text-wrap:balance}
+p{margin:8px 0 14px;max-width:47em}
+b,dt{color:#724486}
+.scope,.markup{background:#251b2d;color:#fbf6ff;border-radius:12px;padding:clamp(18px,4vw,34px)}
+.scope{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.scope strong{color:#efc7ff;font-size:clamp(2.25rem,6vw,4.4rem);line-height:1.1;letter-spacing:-.04em}
+.scope p{margin:5px 0 0;line-height:1.55}
+.scope small{grid-column:1/-1;border-top:1px solid #54435e;padding-top:13px;color:#e6d6ec}
+.story{display:grid;grid-template-columns:1.5fr 1fr;gap:clamp(18px,4vw,52px);align-items:center;background:#eee6f0;border:0;padding:clamp(18px,4vw,38px);margin-top:24px;border-radius:12px}
+figure{margin:0;text-align:center}
+figure img{width:min(100%,240px);height:auto;display:block;margin:auto;border-radius:12px;box-shadow:0 6px 22px #24192a20}
+figcaption,.caption{font-size:.9rem;color:#65586b;margin-top:12px}
+dl{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+dl div,aside{background:#eee6f0;padding:16px 20px}
+dt{font-weight:700}dd,aside p{margin:4px 0 0}
+.markup{padding-block:20px}
+.markup p{font-size:.9rem;color:#e3cce9}
+.markup div{border-top:1px solid #54435e;padding:10px 0;display:grid;grid-template-columns:13rem auto}
+code{color:#efc7ff;font-size:1rem}
+summary{cursor:pointer;padding:14px 0;font-weight:700}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#eee6f0;padding:14px;font-size:.95rem}
+aside{border-left:4px solid #8f62a1}
+aside strong{font-size:1.2rem}
+@media(max-width:650px){
+.story,dl,.markup div{grid-template-columns:1fr}
+.scope{gap:14px 10px;font-size:.9rem}
+.scope small{font-size:.77rem}
+.story h2{font-size:clamp(1.1rem,5.2vw,1.45rem)}
+}
+</style>
