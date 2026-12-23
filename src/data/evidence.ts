@@ -21,7 +21,7 @@ export interface CaseEvidence {
   source?: { label: string; url: string };
   examples?: { title: string; summary: string; items: Example[] };
   clipResults?: Record<string, string>;
-  flow?: { title: string; input: string; outcomes: string[] };
+  flow?: { title: string; input: string; outcomes: string[]; review?: string };
 }
 
 export const evidence: Partial<Record<string, CaseEvidence>> = {
@@ -74,6 +74,17 @@ export const evidence: Partial<Record<string, CaseEvidence>> = {
       items: [
         { title: '《Get 你的愛情飲料》活動圖', description: '圖片來源為 OOOPEN Lab 公開案例。', cover: 'images/commercial/eatgether-quiz.webp', url: eatgetherCampaign },
       ],
+    },
+  },
+  'meta-ads': {
+    flow: {
+      title: '投放策略示意',
+      input: '同一個婦科衛教主題，依預期行動分成兩組。',
+      outcomes: [
+        '內容互動｜用 Reels 帶出衛教問題，追蹤內容互動量和每次互動成本。',
+        '粉專成長｜另開導粉活動，以 Meta 歸因的 Facebook 粉專按讚和每次成本衡量。',
+      ],
+      review: '我與同事共同執行投放，檢視花費與素材成效，再討論後續調整。月報回顧時會把兩組數字分開讀，並記下期間的目標、素材與預算變更，作為下一輪測試的依據。',
     },
   },
   'line-ai': {

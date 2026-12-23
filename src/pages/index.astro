@@ -7,6 +7,7 @@ import {project,asset,detail,youtubeId,bio,horizontalPicks,categories} from '../
 const hero=project('first-crush');
 const trailer=hero.media[0];
 const campaign=project('eatgether-quiz');
+const advertising=project('meta-ads');
 const portraitPicks=['uni-journal','dr-tu','gold-kirin-zongyi','hua-yun'].map(project);
 
 ---
@@ -23,6 +24,12 @@ const portraitPicks=['uni-journal','dr-tu','gold-kirin-zongyi','hua-yun'].map(pr
   <div><h3><a href={detail(campaign)}>{campaign.title}</a></h3>
   <p>心理測驗活動累計近 20 萬次完成填答。App 月活躍用戶較前一個月增加 15%。</p>
   <a class="textlink" href={detail(campaign)}>看活動案例</a></div>
+</article>
+<article class="campaign-preview">
+  <div class="campaign-goals"><span>內容互動</span><span>粉專成長</span></div>
+  <div><h3><a href={detail(advertising)}>{advertising.title}</a></h3>
+  <p>同一個衛教主題分兩組投放，各自追蹤互動和導粉成果。</p>
+  <a class="textlink" href={detail(advertising)}>看投放案例</a></div>
 </article></section>
 <section class="archive-band"><div class="wrap section"><div class="heading"><h2>全部作品</h2><a class="button ink" href="/works/">打開完整作品集</a></div><div class="collection">{categories.slice(1).map(c=><a href={'/works/?category='+encodeURIComponent(c)}>{c}</a>)}</div></div></section>
 <section class="wrap section about-blurb"><div class="profile-heading"><ProfilePhoto /><h2>劉宇軒｜簡歷</h2></div><div><p>{bio}</p><div class="actions"><a class="textlink" href="/about/">學經歷與技能</a><a class="textlink" href="/about/#contact">談合作</a></div></div></section></Base>

@@ -48,6 +48,15 @@ const systems: Project[] = [
 ];
 const campaigns: Project[] = [
   {
+    slug: 'meta-ads',
+    title: '醫師社群｜Meta 廣告投放',
+    category: '活動行銷',
+    role: '與同事共同執行投放、追蹤成效',
+    summary: '把衛教內容互動和粉專成長拆成不同活動，依各自的目標追蹤預算與素材表現，再討論後續測試。',
+    cover: '',
+    media: [],
+  },
+  {
     slug: 'eatgether-quiz',
     title: 'Eatgether｜Get 你的愛情飲料',
     category: '活動行銷',

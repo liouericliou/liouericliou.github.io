@@ -30,5 +30,6 @@ const { metrics, details, source, examples, flow } = Astro.props.data;
   <div class="case-flow">
     <p>{flow.input}</p>
     <ul>{flow.outcomes.map(outcome => <li>{outcome}</li>)}</ul>
+    {flow.review && <p class="case-flow-review">{flow.review}</p>}
   </div>
 </section>}
