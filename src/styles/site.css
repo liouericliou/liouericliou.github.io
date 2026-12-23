@@ -88,3 +88,4 @@
   .tactic-grid{grid-template-columns:1fr;gap:10px}
 }
 .detail:has(.geo) .project-head .page-title{font-size:clamp(1.32rem,6.1vw,3.4rem)}
+.detail:has(.line-case) .project-head .page-title{font-size:clamp(1.3rem,6.5vw,3.4rem)}

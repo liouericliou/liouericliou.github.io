@@ -87,6 +87,24 @@ export const evidence: Partial<Record<string, CaseEvidence>> = {
       ],
     },
   },
+  'pap-reports': {
+    tactics: {
+      title: '五份季報，哪些步驟能自動化？',
+      items: [
+        {title:'四份可自動產出',destination:'一份仍需人工確認',measurement:'我選擇獨立的季報網站，只讀取原系統的資料，讓使用者能預覽並下載 Excel。'},
+        {title:'用七季歷史資料比對',destination:'七季計算結果均通過核對',measurement:'我在測試站預覽並下載第三季報表，核對調整後的 Excel 與既有報表，資料一致。正式版仍在開發。'},
+      ],
+    },
+  },
+  'autocut': {
+    tactics: {
+      title:'從口播原片到剪映草稿',
+      items:[
+        {title:'先整理素材',destination:'批次轉寫、校正字幕、整理片段',measurement:'我提供範本與原片，決定沿用剪映。工具先排好可編輯的時間軸，後續再由我調整節奏。'},
+        {title:'保留人工精剪',destination:'60 秒短片初剪約省 30–60 分鐘',measurement:'這是我實際製作的估計。交片前仍會核對素材、抽播草稿，並檢查字幕與剪接點。'},
+      ],
+    },
+  },
   'meta-ads': {
     comparison: {
       metric: '每個 FB 粉專按讚的平均成本',
@@ -101,13 +119,6 @@ export const evidence: Partial<Record<string, CaseEvidence>> = {
         { title: 'Reels 貼文互動', destination: '導到衛教貼文本身', measurement: '追蹤貼文互動次數，並比較每次互動成本。' },
         { title: 'IG 個人檔案導流', destination: '導向醫師的 IG 個人檔案', measurement: '另行核對 Meta 歸因的 FB 粉專按讚。IG 新增追蹤以帳號洞察為準。' },
       ],
-    },
-  },
-  'line-ai': {
-    flow: {
-      title: 'LINE 客服分流示意',
-      input: '使用者在既有 LINE 帳號提問，系統先分類。',
-      outcomes: ['一般問題 → 使用核可回覆', '個人醫療問題 → 交由真人接手'],
     },
   },
 };

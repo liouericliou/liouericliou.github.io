@@ -1,0 +1,58 @@
+---
+const captures = [
+  ['reply','收費詢問','平台先說明各院所收費不同，提醒使用者向院所確認實際費用。','LINE 回覆節錄，說明平台沒有各院所的收費資訊'],
+  ['clinic','院所查詢','系統依使用者提供的區域回傳合作院所。圖中的地點和院所名單已遮蔽。','LINE 依所在地或鄰近區域提供合作院所，名單已遮蔽'],
+];
+const routes = [
+  ['一般服務問題','使用核可回覆','例如服務時間、如何查詢合作院所。'],
+  ['一般衛教問題','提供衛教文章','只提供已審核的內容，讓讀者查看完整說明。'],
+  ['需要個別判斷','通知真人接手','涉及個人醫療判斷、確切報價或客訴時，交由人員回覆。'],
+];
+---
+<div class="line-case">
+  <section>
+    <h2>在 LINE 裡，使用者會收到什麼？</h2>
+    <div class="captures">{captures.map(([file,title,caption,alt])=>
+      <figure>
+        <a href={'/images/line/'+file+'.png'} target="_blank" rel="noopener noreferrer" aria-label={'放大'+title+'的回覆畫面'}>
+          <img src={'/images/line/'+file+'.png'} alt={alt} width="1080" height={file==='reply'?743:628}/>
+        </a>
+        <figcaption><strong>{title}</strong><p>{caption}</p></figcaption>
+      </figure>
+    )}</div>
+    <small>實際回覆節錄，已遮蔽個人訊息與識別資訊。點圖可放大。</small>
+  </section>
+  <section>
+    <h2>我怎麼劃分自動回覆的範圍？</h2>
+    <p>同樣問到費用，「去哪裡查收費」可以說明查詢方式，「我這次要付多少」就需要人員確認。我把這類差異整理成三種處理規則。</p>
+    <ol>{routes.map(([topic,action,example],i)=><li><span>0{i+1}　{topic}</span><h3>{action}</h3><p>{example}</p></li>)}</ol>
+  </section>
+  <section class="line-test">
+    <h2>上線前，我用手機走過完整的轉接流程</h2>
+    <div class="checks"><div><strong>30 題</strong>由我設計，納入 130 題測試題庫</div>
+    <div><strong>9 題</strong>在正式帳號限量測試，分類全部正確</div></div>
+    <p>我也實測了真人接手的每一步，從使用者提問、客服收到通知，到客服回覆後，手機能在原本的 LINE 對話中收到訊息。</p>
+    <small>2026 年 6 月 17 日全面開放，6 月 22 日完成維運交接。以上數字為上線測試紀錄。</small>
+  </section>
+</div>
+<style>
+.line-case{max-width:970px;line-height:1.7}
+section{margin:32px 0 0}
+h2{margin:0 0 16px;font:700 clamp(1.35rem,2.65vw,1.9rem)/1.45 var(--serif);text-wrap:balance}
+p,h3,figure{margin:0}p{max-width:48em}
+.captures,.checks,ol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+figure a{display:grid;background:#1b1b1b;aspect-ratio:1080/743;border-radius:10px;overflow:hidden;cursor:zoom-in}
+img{width:100%;height:auto;display:block}
+figcaption{padding-top:12px}
+figcaption strong,h3{font-size:1.12rem}
+small{display:block;margin-top:12px;color:var(--muted)}
+ol{list-style:none;padding:0;grid-template-columns:repeat(3,minmax(0,1fr))}
+li{border-top:3px solid #946fa3;background:#eee6f0;padding:16px}
+li span{color:#664477;font-size:.9rem;font-weight:bold}
+h3{margin:4px 0}
+.line-test{background:#251b2d;color:#faf6ff;padding:clamp(18px,4vw,32px);border-radius:12px}
+.line-test small{color:#e8d9ed}
+.checks{margin:0 0 18px;padding-bottom:18px;border-bottom:1px solid #54425f}
+.checks strong{display:block;color:#efc7ff;font-size:2.1rem}
+@media(max-width:670px){.captures,ol,.checks{grid-template-columns:1fr}.checks{gap:6px}figure a{aspect-ratio:auto}.captures{gap:24px}}
+</style>

@@ -1,4 +1,5 @@
 ---
+import LineCase from '../../components/LineCase.astro';
 import Wen8Case from '../../components/Wen8Case.astro';
 import Base from '../../layouts/Base.astro';
 import ProjectEvidence from '../../components/ProjectEvidence.astro';
@@ -17,9 +18,19 @@ const sections=[...new Set(p.media.map(heading))];
 <Base title={p.title+'｜劉宇軒'} description={p.summary} cover={p.cover||undefined}><section class="wrap section detail"><a class="textlink" href="/works/">返回完整作品集</a>
 <header class="project-head"><div class="cardmeta">{p.category}{p.year&&'　／　'+p.year}</div><h1 class="page-title">{p.title}</h1><p class="byline">{p.role}</p><p>{p.summary}</p>
 {p.more&&<a class="button ink" href={p.more} target="_blank" rel="noopener noreferrer">到 {platform(p.more)} 專頁看全部作品</a>}</header>
+{p.slug==='line-ai'&&<LineCase/>}
 {p.slug==='wen8-seo-geo'&&<Wen8Case/>}
 {p.slug==='wen8'&&<a class="textlink" href="/works/wen8-seo-geo/">官網改版案例｜問8 如何把 380 題問答放進衛教文章 →</a>}
 {proof&&<ProjectEvidence data={proof}/>}
+{p.slug==='meta-ads'&&<section class="case-group case-tactics">
+  <h2>報表顯示 0 元，當天真的沒投放嗎？</h2>
+  <p class="case-copy">在另一個廣告報表專案中，我和團隊發現，平台沒有傳回資料時，日報也可能寫成「花費 0 元」。我確認了新的判斷規則，讓同事知道何時需要重新查證。</p>
+  <div class="tactic-grid">
+    <article><h3>確認沒有投放</h3><p class="tactic-destination">顯示 0 元</p><p>平台有回傳完整資料，能確認這段期間未投放。</p></article>
+    <article><h3>平台資料缺漏</h3><p class="tactic-destination">標示「查不到」</p><p>保留缺漏狀態，提醒同事重新核對，避免用錯誤的金額判斷剩餘預算。</p></article>
+  </div>
+  <p class="case-copy">這份廣告日報與週報通過 85 項模擬測試，上線後再連續 6 天核對報表與紀錄。</p>
+</section>}
 {sections.map(group=><section class="case-group"><h2>{group}</h2><div class:list={['case-grid',{'portrait-grid':group==='直式短影音','link-list':group==='閱讀原稿'}]}>{p.media.filter(m=>heading(m)===group).map(m=>{
 const cover=m.cover||((m===p.media[0]&&group==='橫式影片')?p.cover:'');
 const id=youtubeId(m.url);
