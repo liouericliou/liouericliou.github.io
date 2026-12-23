@@ -1,0 +1,34 @@
+---
+import { asset, youtubeId } from '../data/portfolio';
+import type { CaseEvidence } from '../data/evidence';
+
+interface Props { data: CaseEvidence; }
+const { metrics, details, source, examples, flow } = Astro.props.data;
+---
+{metrics?.length && <section class="case-group" aria-labelledby="results-title">
+  <h2 id="results-title">成效</h2>
+  <dl class="case-metrics">
+    {metrics.map(({ label, value }) => <div><dt>{label}</dt><dd>{value}</dd></div>)}
+  </dl>
+  {details && <p class="case-copy">{details}</p>}
+  {source && <a class="textlink" href={source.url} target="_blank" rel="noopener noreferrer">{source.label}</a>}
+</section>}
+{examples && <section class="case-group" aria-labelledby="examples-title">
+  <h2 id="examples-title">{examples.title}</h2>
+  <p class="case-copy">{examples.summary}</p>
+  <div class="case-examples">
+    {examples.items.map(({ title, description, cover, url }) => <figure>
+      {url
+        ? <a class="example-cover" href={url} target="_blank" rel="noopener noreferrer" data-youtube={youtubeId(url)} data-label={title} aria-label={title}><img src={asset(cover)} alt={title} loading="lazy" /></a>
+        : <img src={asset(cover)} alt={title} loading="lazy" />}
+      <figcaption><b>{title}</b><p>{description}</p></figcaption>
+    </figure>)}
+  </div>
+</section>}
+{flow && <section class="case-group" aria-labelledby="flow-title">
+  <h2 id="flow-title">{flow.title}</h2>
+  <div class="case-flow">
+    <p>{flow.input}</p>
+    <ul>{flow.outcomes.map(outcome => <li>{outcome}</li>)}</ul>
+  </div>
+</section>}

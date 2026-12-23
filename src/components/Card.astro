@@ -1,17 +1,17 @@
 ---
 import { asset,detail,youtubeId,platform,type Project } from '../data/portfolio';
-interface Props { p: Project; }
-const {p}=Astro.props;
+interface Props { p: Project; highlight?: string; }
+const {p,highlight}=Astro.props;
 const first=p.media[0];
 const video=first&&youtubeId(first.url);
 const image=p.cover?asset(p.cover):video?'https://i.ytimg.com/vi/'+video+'/hqdefault.jpg':undefined;
 const internal=!first;
-const tag=p.category==='系統'?'系統案例':p.category==='劇本'?'閱讀原稿':'觀看代表作';
+const tag=p.category==='系統'?'系統案例':p.category==='劇本'?'閱讀原稿':internal?'看案例':'觀看代表作';
 const series=p.media.length>1&& !['電影','劇本'].includes(p.category);
 ---
 <article class="card" data-slug={p.slug} data-category={p.category} data-script={p.media.some(m=>m.label.includes('劇本')||m.label.includes('大綱'))}>
 <a class:list={['cover',{typecover:!image,'vertical-cover':first?.vertical}]} href={internal?detail(p):first.url} target={internal?undefined:'_blank'} rel={internal?undefined:'noopener noreferrer'} data-youtube={!internal&&first?youtubeId(first.url):undefined} data-label={p.title} data-vertical={first?.vertical} aria-label={tag+'：'+p.title}>
 {image?<img src={image} loading="lazy" alt={p.title+'作品封面'}/>:<span class="covertext">{p.title.split('｜').pop()}</span>}
 <span class="play" aria-hidden="true">{p.category==='劇本'?'讀':internal?'＋':'▶'}</span></a>
-<div class="cardmeta"><span>{p.category}</span>{p.year&&<span>{p.year}</span>}</div><h3><a href={detail(p)}>{p.title}</a></h3><p>{p.role}</p>
+<div class="cardmeta"><span>{p.category}</span>{p.year&&<span>{p.year}</span>}</div><h3><a href={detail(p)}>{p.title}</a></h3><p>{p.role}</p>{highlight&&<p class="card-highlight">{highlight}</p>}
 <div class="cardlinks"><a href={detail(p)}>{series?'看系列選片':'作品介紹'}</a>{p.more&&<a href={p.more} target="_blank" rel="noopener noreferrer">到 {platform(p.more)} 看全部</a>}</div></article>

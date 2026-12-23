@@ -1,5 +1,6 @@
 import commercial from './commercial.json';
 import films from './films.json';
+export { resume104 as resume, cakeResume } from './evidence';
 
 export type Media = { label: string; url: string; cover?: string; vertical?: boolean };
 export type Project = {
@@ -45,8 +46,20 @@ const systems: Project[] = [
   },
   {slug:'pharmacy-ai',title:'藥局 AI 功能',category:'系統',role:'功能開發中',summary:'以藥局已採用的 POS 與健保申報系統為基礎，從零開發新的 AI 功能。目前仍在開發中。',cover:'',media:[]}
 ];
-export const projects: Project[] = [films[0], ...commercial, ...films.slice(1), ...systems];
-export const categories = ['全部','品牌廣告','醫療社群','生命禮儀','活動紀錄與幕後','電影','劇本','系統'];
+const campaigns: Project[] = [
+  {
+    slug: 'eatgether-quiz',
+    title: 'Eatgether｜Get 你的愛情飲料',
+    category: '活動行銷',
+    role: '參與團隊製作',
+    summary: '結合 MBTI、飲料卡與 App 社群的心理測驗活動。',
+    cover: 'images/commercial/eatgether-quiz.webp',
+    year: 2023,
+    media: [],
+  },
+];
+export const projects: Project[] = [films[0], ...commercial, ...campaigns, ...films.slice(1), ...systems];
+export const categories = ['全部','品牌廣告','醫療社群','生命禮儀','活動行銷','活動紀錄與幕後','電影','劇本','系統'];
 export const detail = (p: Project) => '/works/' + p.slug + '/';
 export const asset = (path: string) => '/' + path;
 export function project(slug: string) {
@@ -60,13 +73,13 @@ export function youtubeId(url: string) {
   if (/^(www\.|m\.)?youtube\.com$/.test(u.hostname))
     return u.searchParams.get('v') || u.pathname.match(/^\/(?:shorts|embed)\/([^/]+)/)?.[1];
 }
-export const resume = 'https://pda.104.com.tw/profile/share/jMxcqzPtr2f4tFnDvMJRrX9bK3epRyWx';
 export const bio = '我是劉宇軒，畢業於臺藝大電影學系。我做影音企劃與內容行銷，曾參與社群成長、EDM 和 App 活動。現在在牛蛙負責醫療影音，並與同事合作執行 Meta 廣告投放。';
 
 export const horizontalPicks = ['wen8', 'medi-clinic', 'gold-kirin'].map(project);
 export const portraitPicks = ['uni-journal', 'dr-tu', 'dr-yang', 'dr-chen', 'dr-li'].map(project);
-export const groupTitles = ['橫式影片','直式短影音','電影短片','劇本與故事大綱','系統案例'];
+export const groupTitles = ['橫式影片','直式短影音','活動行銷','電影短片','劇本與故事大綱','系統案例'];
 export function projectGroup(p: Project) {
+  if (p.category === '活動行銷') return '活動行銷';
   if (p.category === '電影') return '電影短片';
   if (p.category === '劇本') return '劇本與故事大綱';
   if (p.category === '系統') return '系統案例';
