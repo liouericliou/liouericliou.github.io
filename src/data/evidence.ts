@@ -23,10 +23,8 @@ export interface CaseEvidence {
   clipResults?: Record<string, string>;
   flow?: { title: string; input: string; outcomes: string[] };
   comparison?: {
-    metric: string;
     period: string;
-    before: { month: string; index: number };
-    after: { month: string; index: number };
+    series: { metric: string; unit: string; before: number; after: number; trend: string }[];
     context: string;
   };
   tactics?: {
@@ -106,19 +104,22 @@ export const evidence: Partial<Record<string, CaseEvidence>> = {
     },
   },
   'meta-ads': {
+    highlight: 'FB 粉專按讚成本降約 74%・IG 個人檔案造訪達原來的 4.3 倍',
     comparison: {
-      metric: '每個 FB 粉專按讚的平均成本',
-      period: '單一醫師案例｜2026 年 8–9 月整月比較',
-      before: { month: '8 月', index: 100 },
-      after: { month: '9 月', index: 30 },
-      context: '資料為 Meta 廣告月報的歸因結果。期間也調整了活動目標、素材與預算。',
+      period: '單一醫師｜2026 年 8 月與 9 月整月比較',
+      series: [
+        { metric: 'FB 版位每次粉專按讚成本', unit: '元', before: 142, after: 37, trend: '下降約 74%' },
+        { metric: 'IG 個人檔案造訪', unit: '次', before: 92, after: 398, trend: '達原來的 4.3 倍' },
+      ],
+      context: 'FB 單價以 FB 版位花費除以該版位的粉專按讚數，金額四捨五入至元。IG 造訪包含各平台廣告帶來的造訪次數，新增追蹤需另行統計。',
     },
     tactics: {
-      title: '同一衛教主題，分成兩組投放',
+      title: '9 月 16 日起，同一主題分兩組投放',
       items: [
-        { title: 'Reels 貼文互動', destination: '導到衛教貼文本身', measurement: '追蹤貼文互動次數，並比較每次互動成本。' },
-        { title: 'IG 個人檔案導流', destination: '導向醫師的 IG 個人檔案', measurement: '另行核對 Meta 歸因的 FB 粉專按讚。IG 新增追蹤以帳號洞察為準。' },
+        { title: 'Reels 互動組', destination: '5,120 次貼文互動', measurement: '觀眾留在影片上互動。我們逐一比較五組素材、十則廣告的表現。互動包含影片觀看、留言和分享等行為。' },
+        { title: 'IG 個人檔案導流組', destination: '348 次 IG 個人檔案造訪', measurement: '按鈕導向 IG，廣告也在 FB 曝光。這組造訪中，232 次來自 IG 版位，116 次來自 FB 版位。' },
       ],
     },
+    details: '兩組都統計到 9 月 30 日。若下一輪以增加 IG 造訪為目標，我會先測試提高 IG 版位的預算占比，觀察每次造訪成本。當月也調整了題材與預算，單靠前後比較，無法分辨哪項改動影響最大。',
   },
 };

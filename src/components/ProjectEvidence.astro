@@ -4,26 +4,24 @@ import type { CaseEvidence } from '../data/evidence';
 
 interface Props { data: CaseEvidence; }
 const { metrics, details, source, examples, flow, comparison, tactics } = Astro.props.data;
-const reduction = comparison && Math.round((1 - comparison.after.index / comparison.before.index) * 100);
 ---
 {comparison && <figure class="case-comparison" aria-labelledby="comparison-title">
+  <h2 id="comparison-title">{comparison.period}</h2>
   <div class="comparison-body">
-    <div>
-      <h2 id="comparison-title">{comparison.metric}</h2>
-      <p class="comparison-rate">約降 <strong>{reduction}<span>%</span></strong></p>
-      <p class="comparison-period">{comparison.period}</p>
-    </div>
-    <div class="comparison-chart">
-      <p>相對成本指數（{comparison.before.month}＝{comparison.before.index}）</p>
-      <dl>
-        {[comparison.before, comparison.after].map(({ month, index }, i) =>
-          <div class:list={['comparison-row', { 'comparison-row-after': i === 1 }]}>
-            <dt>{month}</dt>
-            <dd><span class="comparison-track" aria-hidden="true"><span style={{ width: index + '%' }}></span></span><strong>{index}</strong></dd>
-          </div>
-        )}
-      </dl>
-    </div>
+    {comparison.series.map(({ metric, unit, before, after, trend }) =>
+      <div class="comparison-chart">
+        <h3>{metric}</h3>
+        <p class="comparison-rate">{trend}</p>
+        <dl>
+          {[before, after].map((value, i) =>
+            <div class:list={['comparison-row', { 'comparison-row-after': i === 1 }]}>
+              <dt>{i === 0 ? '8 月' : '9 月'}</dt>
+              <dd><span class="comparison-track" aria-hidden="true"><span style={{ width: (value/Math.max(before, after))*100 + '%' }}></span></span><strong>{value + " " + unit}</strong></dd>
+            </div>
+          )}
+        </dl>
+      </div>
+    )}
   </div>
   <figcaption>{comparison.context}</figcaption>
 </figure>}
@@ -36,6 +34,7 @@ const reduction = comparison && Math.round((1 - comparison.after.index / compari
       <p>{measurement}</p>
     </article>)}
   </div>
+  {details && !metrics?.length && <p class="case-copy">{details}</p>}
 </section>}
 {metrics?.length && <section class="case-group" aria-labelledby="results-title">
   <h2 id="results-title">成效</h2>

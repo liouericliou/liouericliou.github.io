@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import {evidence} from '../../data/evidence';
 import Card from '../../components/Card.astro';
 import {projects,categories,groupTitles,projectGroup,horizontalPicks,portraitPicks,originals,type Project} from '../../data/portfolio';
 const ordered=[...new Set([...horizontalPicks,...portraitPicks,...projects])];
@@ -13,7 +14,7 @@ function groupEntries(group: string): Project[] {
   });
 }
 ---
-<Base title="作品總覽｜劉宇軒"><div class="wrap section"><h1 class="page-title">作品總覽</h1><nav class="filters" aria-label="作品分類">{categories.map((c,i)=><a class:list={{active:i===0}} href={i?'?category='+encodeURIComponent(c):'/works/'} data-filter={c}>{c}</a>)}</nav>{groupTitles.map(group=><section class="archive-group"><h2>{group}</h2><div class:list={['worksgrid',{'portrait-grid':group==='直式短影音'}]}>{groupEntries(group).map(p=><Card p={p}/>)}</div></section>)}
+<Base title="作品總覽｜劉宇軒"><div class="wrap section"><h1 class="page-title">作品總覽</h1><nav class="filters" aria-label="作品分類">{categories.map((c,i)=><a class:list={{active:i===0}} href={i?'?category='+encodeURIComponent(c):'/works/'} data-filter={c}>{c}</a>)}</nav>{groupTitles.map(group=><section class="archive-group"><h2>{group}</h2><div class:list={['worksgrid',{'portrait-grid':group==='直式短影音'}]}>{groupEntries(group).map(p=><Card p={p} highlight={p.slug==='meta-ads'?evidence[p.slug]?.highlight:undefined}/>)}</div></section>)}
 <aside class="notes"><h2>Google 文件作品集</h2><div class="cardlinks">{originals.map(([name,id])=><a href={'https://docs.google.com/document/d/'+id+'/edit'} target="_blank" rel="noopener noreferrer">{name}</a>)}</div></aside></div>
 <script>
 const filters=[...document.querySelectorAll<HTMLAnchorElement>('[data-filter]')];

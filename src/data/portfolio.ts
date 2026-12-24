@@ -53,7 +53,7 @@ const campaigns: Project[] = [
     title: '醫師社群｜Meta 廣告投放',
     category: '活動行銷',
     role: '與同事共同執行投放、追蹤成效',
-    summary: '將衛教貼文互動與個人檔案導流分開投放，再逐素材核對花費、目的地與成果。',
+    summary: '我和同事一起投放兩位醫師的 Meta 廣告。以其中一位醫師的子宮內膜異位症衛教為例，我們把 Reels 互動和 IG 個人檔案導流分成兩組，再按版位檢視花費與成果。',
     cover: '',
     media: [],
   },
